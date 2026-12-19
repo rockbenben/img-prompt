@@ -14,10 +14,10 @@
   dependencies:
     "@ant-design/fast-color" "^3.0.0"
 
-"@ant-design/cssinjs-utils@^2.1.2":
-  version "2.1.2"
-  resolved "https://registry.npmmirror.com/@ant-design/cssinjs-utils/-/cssinjs-utils-2.1.2.tgz#a4a57e02dd7e7c3732ab7f1df406df98b5542d12"
-  integrity sha512-5fTHQ158jJJ5dC/ECeyIdZUzKxE/mpEMRZxthyG1sw/AKRHKgJBg00Yi6ACVXgycdje7KahRNvNET/uBccwCnA==
+"@ant-design/cssinjs-utils@^2.1.3":
+  version "2.1.3"
+  resolved "https://registry.npmjs.org/@ant-design/cssinjs-utils/-/cssinjs-utils-2.1.3.tgz#9b41895919fd5df38a71435df303fe617adabdfe"
+  integrity sha512-WD/40OgZ+r4GdOwk9G3jZMfZwZFvYLA1JaWCfZ+u7EjprK8Qih5r/SxCI4hCDwx+wOulsc8JyptuNYNYx1EajA==
   dependencies:
     "@ant-design/cssinjs" "^2.1.2"
     "@babel/runtime" "^7.23.2"
@@ -46,7 +46,7 @@
   resolved "https://registry.npmmirror.com/@ant-design/icons-svg/-/icons-svg-4.6.0.tgz#5f7ebfe2a6b7c871920f73db095bd4ab50d7764d"
   integrity sha512-PRomU725ABMf/lnQp5HiB7my1kjEbFY0D10N4lXYxK6TIB1gKjIVD5MRThpDaezLgw1D774J8eOeeDB0M6wHrQ==
 
-"@ant-design/icons@^6", "@ant-design/icons@^6.3.4":
+"@ant-design/icons@^6.3.4":
   version "6.3.4"
   resolved "https://registry.npmmirror.com/@ant-design/icons/-/icons-6.3.4.tgz#9a76f7b6b4554a65f25e3e5c439405b96c4ebd71"
   integrity sha512-kDoUlppczVyCUTFthF6cHmPzMBYqNZQhu9j6EyIX/YIdM9j9CZNZoJUjzVw7/1v1VO8WwVMmPp15r/uwIAS0AQ==
@@ -228,14 +228,14 @@
   resolved "https://registry.npmmirror.com/@eloqnt/config/-/config-0.1.2.tgz#0523b403856dd1e66588e6741a403b1d0a3e7788"
   integrity sha512-0pdjiCFur3M1fxuoPIoLS/ElTNerOdmkjToiLi399ITOLE/HRvHxJ5OjuOPQqPIZcbYXr2+WAWu3dnXMjt/WZg==
 
-"@eloqnt/extractor@~0.1.0":
-  version "0.1.0"
-  resolved "https://registry.npmmirror.com/@eloqnt/extractor/-/extractor-0.1.0.tgz#11ff08896e9db4c02637379914392fb6a0938ebe"
-  integrity sha512-ZesGo0H7jCqGLvCE2e0vyUNhRPBnIRc3xuCtCMsrSXTc+DTtjhXfyF+BtCmDk2WVEgExL0e8Y3bJQygjmr3qdw==
+"@eloqnt/extractor@~0.1.2":
+  version "0.1.2"
+  resolved "https://registry.npmjs.org/@eloqnt/extractor/-/extractor-0.1.2.tgz#e7cdeeb958b57ba9e6682c28551ef454a82d71b4"
+  integrity sha512-wbMqQx+fPk40cs06RG0lmg4oUfLxU+eeFuX4ArEKxFlnTzW7VwYm4e1hdixJF9WdFER4VyxgbB9lv/Moexor6Q==
   dependencies:
     "@eloqnt/messages" "~0.1.0"
+    "@eloqnt/swc-plugin-extractor" "4.15.3"
     "@swc/core" "~1.16.0"
-    next-intl-swc-plugin-extractor "4.15.1"
 
 "@eloqnt/format-json@~0.1.1":
   version "0.1.1"
@@ -252,6 +252,13 @@
     "@eloqnt/config" "^0.1.2"
     po-parser "^2.2.0"
 
+"@eloqnt/icu-minify@^4.16.1":
+  version "4.16.1"
+  resolved "https://registry.npmjs.org/@eloqnt/icu-minify/-/icu-minify-4.16.1.tgz#e3831d9b64a79c661bd55624238ef595f2b89322"
+  integrity sha512-buRqfLzvEWAXT5FFiRqhXOICNzOSsbGk3Iz4yiy0Tb23aDbGjBbPe59/PArAlrC0avpQ4SBYIKyLyEMHwyw8bQ==
+  dependencies:
+    "@formatjs/icu-messageformat-parser" "^3.4.0"
+
 "@eloqnt/messages@~0.1.0":
   version "0.1.0"
   resolved "https://registry.npmmirror.com/@eloqnt/messages/-/messages-0.1.0.tgz#5cae533dc583449b6ae91fb90d0d1ef6ca63a319"
@@ -260,6 +267,11 @@
     "@eloqnt/config" "~0.1.2"
     "@eloqnt/format-json" "~0.1.1"
     "@eloqnt/format-po" "~0.1.2"
+
+"@eloqnt/swc-plugin-extractor@4.15.3":
+  version "4.15.3"
+  resolved "https://registry.npmjs.org/@eloqnt/swc-plugin-extractor/-/swc-plugin-extractor-4.15.3.tgz#86722d80624879a6e37fcfadb6fae02f7ff18803"
+  integrity sha512-6/4B8mBiMWI0DVV9eMhatOibcJ/amYjWn/7XyjW1SrMwhjdxNb62Hv+MbKt3cPOUHXXysFmsh4TL2s6Ev4U9Eg==
 
 "@emnapi/core@^1.11.3":
   version "1.11.3"
@@ -368,11 +380,6 @@
     "@eslint/core" "^0.17.0"
     levn "^0.4.1"
 
-"@formatjs/fast-memoize@3.1.7":
-  version "3.1.7"
-  resolved "https://registry.npmmirror.com/@formatjs/fast-memoize/-/fast-memoize-3.1.7.tgz#5f79b3756e4bcb5faee47b3a2f01216e1212c9e4"
-  integrity sha512-zXfhLpvA6T7+efdt9JLbBwZ00tT7NsBMDVnDu8rpHeNNv8KfRZAMo2gkG0k9lK/Nzc//3kJ9pImsfuJxk3KhUA==
-
 "@formatjs/fast-memoize@3.1.8", "@formatjs/fast-memoize@^3.1.0":
   version "3.1.8"
   resolved "https://registry.npmmirror.com/@formatjs/fast-memoize/-/fast-memoize-3.1.8.tgz#1442251fe4107ba127904c22a815fae33a961c98"
@@ -390,12 +397,12 @@
   resolved "https://registry.npmmirror.com/@formatjs/icu-skeleton-parser/-/icu-skeleton-parser-2.1.13.tgz#b51ec5c826b93c34d4e45390a4d32d05c222cf07"
   integrity sha512-IdAJ9NrHn7AF0zqncD9UpxQozTYyJtbwwrZnJMEKVxTcOOXtVkUb2XYTpNOGTAv58NCsk0rjRB9G+i2SvBmGAQ==
 
-"@formatjs/intl-localematcher@^0.8.1":
-  version "0.8.14"
-  resolved "https://registry.npmmirror.com/@formatjs/intl-localematcher/-/intl-localematcher-0.8.14.tgz#edae3d2f0a651b6a2c2abc1080fbcf676e7ffc2f"
-  integrity sha512-8O7V38QmbB11+ryJ3KM/znrzXtiqgpXzqNoqDsndHZZ5/zDKTTL+cf5F0mzXkQEwhx8IlWnqYvEovf2S5EwLTw==
+"@formatjs/intl-localematcher@^0.10.1":
+  version "0.10.4"
+  resolved "https://registry.npmjs.org/@formatjs/intl-localematcher/-/intl-localematcher-0.10.4.tgz#994f05f4dc8a8ab0ab8fcca54c0052a52ee68383"
+  integrity sha512-G8uaHxciSKWiKRuBsB/kXd1401ZFXn9OB6N6wXH831b5ffJAnTUOH0dNOvPbMojAntwzvIohGoB8Av+D/yiB+A==
   dependencies:
-    "@formatjs/fast-memoize" "3.1.7"
+    "@formatjs/fast-memoize" "3.1.8"
 
 "@humanfs/core@^0.19.2":
   version "0.19.2"
@@ -433,166 +440,166 @@
   resolved "https://registry.npmmirror.com/@img/colour/-/colour-1.1.0.tgz#b0c2c2fa661adf75effd6b4964497cd80010bb9d"
   integrity sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ==
 
-"@img/sharp-darwin-arm64@0.35.5":
-  version "0.35.5"
-  resolved "https://registry.npmmirror.com/@img/sharp-darwin-arm64/-/sharp-darwin-arm64-0.35.5.tgz#b1e0276d4e9bf26a7fde7b2adcbe076c71015fc2"
-  integrity sha512-QRUlFQ0WxvdWyqqG/WtI3iupfD5rBzmCHXSdPsY91sAtVtTo7Q4cb6zOccZ3gqEqkr0f1As1ehLqmEpDsRf+lg==
+"@img/sharp-darwin-arm64@0.35.6":
+  version "0.35.6"
+  resolved "https://registry.npmjs.org/@img/sharp-darwin-arm64/-/sharp-darwin-arm64-0.35.6.tgz#4ea3271a7dd657c4a2705e267dfe3762ff6c951e"
+  integrity sha512-KYADSb7k/uEBsH4qROTt7d3Kyw/6EhJ7U3cfAnS3lNLahelMWpLkCNkkYQEcC0fvo2B5v4zbRS+iNvcARKS57A==
   optionalDependencies:
-    "@img/sharp-libvips-darwin-arm64" "1.3.4"
+    "@img/sharp-libvips-darwin-arm64" "1.3.5"
 
-"@img/sharp-darwin-x64@0.35.5":
-  version "0.35.5"
-  resolved "https://registry.npmmirror.com/@img/sharp-darwin-x64/-/sharp-darwin-x64-0.35.5.tgz#bff811f9610ef322415e87f7551fd5d773122928"
-  integrity sha512-+BR255RhDlpygUpOc/Jdt1nT6DQ3XG/ERo5wbcdOf5Q320dKtPCKPLR1LJs9VGXRaMa8l1uUa0tkCNOXiAxZUw==
+"@img/sharp-darwin-x64@0.35.6":
+  version "0.35.6"
+  resolved "https://registry.npmjs.org/@img/sharp-darwin-x64/-/sharp-darwin-x64-0.35.6.tgz#ee1c27a5df207c4c05fc69728c83228f10250034"
+  integrity sha512-JmPryNzWaIMVgJp0wtGH9Cnzg2y9iZBCh0ZpydpjX81GrrJ6TV5fdZ2iqY/41dzXZNi7zUfNCrOEO/gyxb9WzA==
   optionalDependencies:
-    "@img/sharp-libvips-darwin-x64" "1.3.4"
+    "@img/sharp-libvips-darwin-x64" "1.3.5"
 
-"@img/sharp-freebsd-wasm32@0.35.5":
-  version "0.35.5"
-  resolved "https://registry.npmmirror.com/@img/sharp-freebsd-wasm32/-/sharp-freebsd-wasm32-0.35.5.tgz#53b6041958608afa2f5f08323091101407e99086"
-  integrity sha512-Y/z91nEZ4uIBX5X3nfTovjU9lHNKFYbL2lpHCLVNmXQK03VIZvXBBt0KxbPGp2SdGSF+2mQU4e+hQaWOt86iAw==
+"@img/sharp-freebsd-wasm32@0.35.6":
+  version "0.35.6"
+  resolved "https://registry.npmjs.org/@img/sharp-freebsd-wasm32/-/sharp-freebsd-wasm32-0.35.6.tgz#6c5a963379bccb88f1abcc7e96ef9fae7b26661a"
+  integrity sha512-LJKJXPzEEodPm/sxojGM3Hyw+ZRLEyiGWb7kbFSKp45Myu5z6Nz8AtXvPxRPYLqrovf57fVx2vMJjp8QpyK1kw==
   dependencies:
-    "@img/sharp-wasm32" "0.35.5"
+    "@img/sharp-wasm32" "0.35.6"
 
-"@img/sharp-libvips-darwin-arm64@1.3.4":
-  version "1.3.4"
-  resolved "https://registry.npmmirror.com/@img/sharp-libvips-darwin-arm64/-/sharp-libvips-darwin-arm64-1.3.4.tgz#f29cbba302384f9a08bdb04d14c57b5cf71da4a4"
-  integrity sha512-5R89nBYiRdUlSWJxPhO+GVtaXzXSxKnRu/xqMn3KTA3L9EB9Oy/P+Nn2f2vlhPuUdy/Zusb2DarbyTpGCfEDuw==
+"@img/sharp-libvips-darwin-arm64@1.3.5":
+  version "1.3.5"
+  resolved "https://registry.npmjs.org/@img/sharp-libvips-darwin-arm64/-/sharp-libvips-darwin-arm64-1.3.5.tgz#99635af0b06467f5e23c919e82b63ac3af58f47c"
+  integrity sha512-MJiGpG6czDeMzK6UdnrrCLYJEouGtLtsqiZZK8MOk0i+GPuKQ+lcpt7Hdi28h5Q0PLGpgTSm1AdWtAxSn6CD+A==
 
-"@img/sharp-libvips-darwin-x64@1.3.4":
-  version "1.3.4"
-  resolved "https://registry.npmmirror.com/@img/sharp-libvips-darwin-x64/-/sharp-libvips-darwin-x64-1.3.4.tgz#527f52721a89dd75614663aef87162a781739bab"
-  integrity sha512-iR2OKH80yi0U+dUplyh3/xdpFvps6YkCwsXenIJxqxR1v9o+xtKTGbS9H7cps+2Vxjc8B1j96p75NmTGjIhtpQ==
+"@img/sharp-libvips-darwin-x64@1.3.5":
+  version "1.3.5"
+  resolved "https://registry.npmjs.org/@img/sharp-libvips-darwin-x64/-/sharp-libvips-darwin-x64-1.3.5.tgz#0a3dbd77fa06c20c66a109f8e0e198aa0a3f969a"
+  integrity sha512-jFJxbGYWkY2heVwjNBMGq0C3p/iXO185mnTXXHmMsSU++/gUJRKRaeyEkNXAMq4/G5S+0wgI9cgJi6uPI+N1xw==
 
-"@img/sharp-libvips-linux-arm64@1.3.4":
-  version "1.3.4"
-  resolved "https://registry.npmmirror.com/@img/sharp-libvips-linux-arm64/-/sharp-libvips-linux-arm64-1.3.4.tgz#78c11c6b0a4b4045c72dacacdec3b10f3e521349"
-  integrity sha512-Y3dgX/6lE2QhQb+Gxy0WZxfg9MEm/JBjamZpS2IklP7xIQoKN4hzAm7KcMVGtaVDt3neE9OKBC7vAfonA/Lr1A==
+"@img/sharp-libvips-linux-arm64@1.3.5":
+  version "1.3.5"
+  resolved "https://registry.npmjs.org/@img/sharp-libvips-linux-arm64/-/sharp-libvips-linux-arm64-1.3.5.tgz#372dd08f43b36ff77cdf58cdf23742d58728a0a7"
+  integrity sha512-uobFASVW42cKPBb+Vzk/ISzq9POzJ2BurZFvZqamTctzBxcAHc8mOBg3m+kxywHoDaOFziZeTg6uCcMv3s3vkA==
 
-"@img/sharp-libvips-linux-arm@1.3.4":
-  version "1.3.4"
-  resolved "https://registry.npmmirror.com/@img/sharp-libvips-linux-arm/-/sharp-libvips-linux-arm-1.3.4.tgz#f5ecd8ebb63690e580438e308ce73015b49516a8"
-  integrity sha512-LmRtTsOHuvM2+wlO2Db37dx5MiZhB0FvSunciw48YjdOkZz9KAiRbm8ujeMOA1INqmei5NapFxYEK1D1ZSidmw==
+"@img/sharp-libvips-linux-arm@1.3.5":
+  version "1.3.5"
+  resolved "https://registry.npmjs.org/@img/sharp-libvips-linux-arm/-/sharp-libvips-linux-arm-1.3.5.tgz#fa487ffeabd7ef09dc26c5cfdafe870f37472920"
+  integrity sha512-rxz62CIW3nu8nVQtjNzLsxU3I590vF3KyD5WIlGAxkFRAF8SRgCxuwJDxMUDFoRXDohHFuBO9l3KNOBY4FfPzQ==
 
-"@img/sharp-libvips-linux-ppc64@1.3.4":
-  version "1.3.4"
-  resolved "https://registry.npmmirror.com/@img/sharp-libvips-linux-ppc64/-/sharp-libvips-linux-ppc64-1.3.4.tgz#b66a4d25bd042eff66c8076b1e4bd99c6d19246e"
-  integrity sha512-Le6boB8Tai0Nis+gIxIpKx68UDVVIqdR8Tin5Yf1z2LJJQLDJvCDRqRu+jC2qCoD+eIomonmOwB4smBRxfVpYQ==
+"@img/sharp-libvips-linux-ppc64@1.3.5":
+  version "1.3.5"
+  resolved "https://registry.npmjs.org/@img/sharp-libvips-linux-ppc64/-/sharp-libvips-linux-ppc64-1.3.5.tgz#773b6dc94edfae3e94f042f6e09dbfeb88263815"
+  integrity sha512-GGNQrxW1GlzSrAYU1s0e6Uf8w24xefGnqxdeC5nebMq/3vG5zhn1nejvUOEmCP97K2W8OnE3jkz+mJiYZonR9g==
 
-"@img/sharp-libvips-linux-riscv64@1.3.4":
-  version "1.3.4"
-  resolved "https://registry.npmmirror.com/@img/sharp-libvips-linux-riscv64/-/sharp-libvips-linux-riscv64-1.3.4.tgz#9dee8b3fd801c0ff5d6083d6558d3c89b8dedc1b"
-  integrity sha512-aHkkIEHPRdQEegJN20MLmGtxYD9R2wQr3Cwpddnu5+YKMt6Uzax7S9h5gpZTo8wyrGuZSlfQ63OevL5mTyOC7Q==
+"@img/sharp-libvips-linux-riscv64@1.3.5":
+  version "1.3.5"
+  resolved "https://registry.npmjs.org/@img/sharp-libvips-linux-riscv64/-/sharp-libvips-linux-riscv64-1.3.5.tgz#13f2b3cf7e13d56e3efc91abdce53e5088c6f6ad"
+  integrity sha512-GPkVkpYZ0SUIntq4rVW5rdw9MDYCMHnRk4rk7jUb9kyBHaK4hZIyzaco5c4scbcOrihrx00ju2moYIVwaQb76g==
 
-"@img/sharp-libvips-linux-s390x@1.3.4":
-  version "1.3.4"
-  resolved "https://registry.npmmirror.com/@img/sharp-libvips-linux-s390x/-/sharp-libvips-linux-s390x-1.3.4.tgz#55a80f118f9ffd7653d20cefde41fca6ba0241e2"
-  integrity sha512-ra/mB6MikESDUO7Yg+Mi95bFBb9GsObURuhnOv3OqknjGe9sZrG8tCe9q0xSIGrtLgvgw0gKnFWcK4blSgQOuQ==
+"@img/sharp-libvips-linux-s390x@1.3.5":
+  version "1.3.5"
+  resolved "https://registry.npmjs.org/@img/sharp-libvips-linux-s390x/-/sharp-libvips-linux-s390x-1.3.5.tgz#f6af22c5993784e010e9a470555b3c188e6d9ba3"
+  integrity sha512-euEyiYAiYzQsQaMiD2ozdHIhv6z7zpQAQ/+DF4U+rK+WX5O/HOtoUG4gzE9RDG3SnH14fjmb0doIETOmSXIXnQ==
 
-"@img/sharp-libvips-linux-x64@1.3.4":
-  version "1.3.4"
-  resolved "https://registry.npmmirror.com/@img/sharp-libvips-linux-x64/-/sharp-libvips-linux-x64-1.3.4.tgz#a0de3840ae386476eb4045d6d2b056a8062c548b"
-  integrity sha512-GJ//SSXbnwSDes02umB3nDJLFcQzw8a18V8fyhqr6tV515tOEMdImjjxj1AoafMRz56F3PHgftnj1QEKSU1zkw==
+"@img/sharp-libvips-linux-x64@1.3.5":
+  version "1.3.5"
+  resolved "https://registry.npmjs.org/@img/sharp-libvips-linux-x64/-/sharp-libvips-linux-x64-1.3.5.tgz#eebee7f2026ab7d3e1f5bd7d3b78cdf871fb9542"
+  integrity sha512-3VGDsRGFGVidz6AIeLWYxNlo6yZizVkEr0O3dgex6rsNHtCm6jgIj6bseSfOamn8Nq/Hcw6JZ9TxTT5ASjy+Sg==
 
-"@img/sharp-libvips-linuxmusl-arm64@1.3.4":
-  version "1.3.4"
-  resolved "https://registry.npmmirror.com/@img/sharp-libvips-linuxmusl-arm64/-/sharp-libvips-linuxmusl-arm64-1.3.4.tgz#420f2418eaec33cef4346e43d96a7864bb3fcbb4"
-  integrity sha512-hvulFwtjUcagsis6BBxHwGFwWoNZjgYmULGVrZcyfNbjA8hKILbRxGg15/7w5HDyXHXUos/j6baAWqnCyQ2DWA==
+"@img/sharp-libvips-linuxmusl-arm64@1.3.5":
+  version "1.3.5"
+  resolved "https://registry.npmjs.org/@img/sharp-libvips-linuxmusl-arm64/-/sharp-libvips-linuxmusl-arm64-1.3.5.tgz#fb2be1f8af189f432be5f44d5a8d4e47e2a5b3d6"
+  integrity sha512-9HL8D3phclHet2O7tYDc2iCvXWwK53K2Aq8vAhyRP0sGlaaPkNrjPSIHB0Zv70OV/k2XEOfM/R/TOQZf5YqTuA==
 
-"@img/sharp-libvips-linuxmusl-x64@1.3.4":
-  version "1.3.4"
-  resolved "https://registry.npmmirror.com/@img/sharp-libvips-linuxmusl-x64/-/sharp-libvips-linuxmusl-x64-1.3.4.tgz#eb5696f7fa521f5f7f3d962fd9ade41deeba6a51"
-  integrity sha512-6zXKeE/p39I1AmA3cJG35eyBGNqNddLnUXjhwBnsGjFPWqf5VKkDBEqaEkPDoTEtkxwi2vv8Tcr2mDyP4So7Fg==
+"@img/sharp-libvips-linuxmusl-x64@1.3.5":
+  version "1.3.5"
+  resolved "https://registry.npmjs.org/@img/sharp-libvips-linuxmusl-x64/-/sharp-libvips-linuxmusl-x64-1.3.5.tgz#c023b0405f012b439195dafa4a82ec213bb592c9"
+  integrity sha512-jqKulDPZucLJvnGhItA8h48eIiV8NbN5pPhYfv2KOYAA7JhuKSLIyrkhXcSoOpeTGpp6M9ALEPWR3WSD1lWTFg==
 
-"@img/sharp-linux-arm64@0.35.5":
-  version "0.35.5"
-  resolved "https://registry.npmmirror.com/@img/sharp-linux-arm64/-/sharp-linux-arm64-0.35.5.tgz#ffaea1b88310b5bc40de48859a7f8f01d07e5e99"
-  integrity sha512-LYVx5JTsOM2CBzmxreh+nl64/3H6Xb09iSLknqH47z2T2DFFxDeFLP5y4dJwe6H7uGQlHPyEEtIqyo3DYsRwdQ==
+"@img/sharp-linux-arm64@0.35.6":
+  version "0.35.6"
+  resolved "https://registry.npmjs.org/@img/sharp-linux-arm64/-/sharp-linux-arm64-0.35.6.tgz#de56f80ddcf147640ebe1604be9d91647e6a22e7"
+  integrity sha512-XcdFuf3VFqBnbe6GzK2HJVrm4qxZFjvVt7MUO3+kIY2vVVt92/6RgnFlyYPr2jIMMYh2L0u3y6Cu51W+vlDeXg==
   optionalDependencies:
-    "@img/sharp-libvips-linux-arm64" "1.3.4"
+    "@img/sharp-libvips-linux-arm64" "1.3.5"
 
-"@img/sharp-linux-arm@0.35.5":
-  version "0.35.5"
-  resolved "https://registry.npmmirror.com/@img/sharp-linux-arm/-/sharp-linux-arm-0.35.5.tgz#950645b8695c200bfdb3c6eccf17c32c26968c23"
-  integrity sha512-LEaXK2WdXVK5ykcw0buWyPMsmLLL2vpHLD6yrNSW+JGEL3BZPA4tpKN6iaMc4AxTTAoaX/sU1rOL51lcIz48ZQ==
+"@img/sharp-linux-arm@0.35.6":
+  version "0.35.6"
+  resolved "https://registry.npmjs.org/@img/sharp-linux-arm/-/sharp-linux-arm-0.35.6.tgz#5843c9fe277e1bf3c28be069651115971c405523"
+  integrity sha512-Bt+upJ9wz8U77LRFAX+Js8m4YV77rSJzQaproiujWp+iuGixrb5K7fiB45r4z6Ggr2bNKtwOTAAYz/QwfLtGjw==
   optionalDependencies:
-    "@img/sharp-libvips-linux-arm" "1.3.4"
+    "@img/sharp-libvips-linux-arm" "1.3.5"
 
-"@img/sharp-linux-ppc64@0.35.5":
-  version "0.35.5"
-  resolved "https://registry.npmmirror.com/@img/sharp-linux-ppc64/-/sharp-linux-ppc64-0.35.5.tgz#af60c7db090411f7af2df2bc1aa764b93b6b8add"
-  integrity sha512-QVxAAq8evVRI9ia2vqgwrmWucn5Dfv+JdWzj75pD8omHLPSP7f8p20O8jxzjCcuCEQEOtYOZUmX1hkiZ0kdevA==
+"@img/sharp-linux-ppc64@0.35.6":
+  version "0.35.6"
+  resolved "https://registry.npmjs.org/@img/sharp-linux-ppc64/-/sharp-linux-ppc64-0.35.6.tgz#d5fa12020c57afa98e54f4d17ab904a6fa613584"
+  integrity sha512-kjOL3DyNNtMZp/yMMNjak5F0LrAB0tdkI23mq5vLBqKBbT/z4+Xm3BIt588j/1OIuj2/zT37B6HuuL65KLDUJQ==
   optionalDependencies:
-    "@img/sharp-libvips-linux-ppc64" "1.3.4"
+    "@img/sharp-libvips-linux-ppc64" "1.3.5"
 
-"@img/sharp-linux-riscv64@0.35.5":
-  version "0.35.5"
-  resolved "https://registry.npmmirror.com/@img/sharp-linux-riscv64/-/sharp-linux-riscv64-0.35.5.tgz#afcd42ac0592330fbf4fff5904574e0e049ba0a4"
-  integrity sha512-LtdreXguaavKODPIfzJ4kffx7UNt1omwtK0rch4EBbbSTXPnxWmYSayXdLJw0fJzQ97kHt1gL/yh4tvU+nCyRQ==
+"@img/sharp-linux-riscv64@0.35.6":
+  version "0.35.6"
+  resolved "https://registry.npmjs.org/@img/sharp-linux-riscv64/-/sharp-linux-riscv64-0.35.6.tgz#fbf92aa9d2e7732888c748ef96d1a5d4244923cf"
+  integrity sha512-Py3xmzx9Kdfon125Y8mhUxty+8HT002EZvXpO/5ChlBUssL7/wTsdioqe90ssgcKUacBIY6XPWDCNy3ga3vO7g==
   optionalDependencies:
-    "@img/sharp-libvips-linux-riscv64" "1.3.4"
+    "@img/sharp-libvips-linux-riscv64" "1.3.5"
 
-"@img/sharp-linux-s390x@0.35.5":
-  version "0.35.5"
-  resolved "https://registry.npmmirror.com/@img/sharp-linux-s390x/-/sharp-linux-s390x-0.35.5.tgz#092e584a8f36f2f90ba98652d6f45432edea87cb"
-  integrity sha512-UZasTOFiYzotTsGOCu42BfUzP6Tu6Do/947iRm1RsLKvlllxwGcn4RN27LibGWceix4Y+Pmw3jsnTcCQIgWjqA==
+"@img/sharp-linux-s390x@0.35.6":
+  version "0.35.6"
+  resolved "https://registry.npmjs.org/@img/sharp-linux-s390x/-/sharp-linux-s390x-0.35.6.tgz#d9558b6f4f2d8a9cfbda0d8c97adeaf471e4530a"
+  integrity sha512-zaUowlVkx7BNhLh4FwTiR3rPK24BzgdS31V2FBdYZPVPqCjevlWj+UyoEvAjUEsaVAIBBWvJ3ykExLgMAIz/rQ==
   optionalDependencies:
-    "@img/sharp-libvips-linux-s390x" "1.3.4"
+    "@img/sharp-libvips-linux-s390x" "1.3.5"
 
-"@img/sharp-linux-x64@0.35.5":
-  version "0.35.5"
-  resolved "https://registry.npmmirror.com/@img/sharp-linux-x64/-/sharp-linux-x64-0.35.5.tgz#f624f6b98c6579084b9fb363d7cb83e2315de79c"
-  integrity sha512-SxFtLTeJInhAA9Q836kux2vZNeOBQEx658qvbboZScr0wIARym3IcGmW7KpVD5sbVg0Ojy+udFQdayYIZyoNog==
+"@img/sharp-linux-x64@0.35.6":
+  version "0.35.6"
+  resolved "https://registry.npmjs.org/@img/sharp-linux-x64/-/sharp-linux-x64-0.35.6.tgz#a7518933a1f3d0e333bf10c9f3d5832df5c81124"
+  integrity sha512-z3/TzV7HWy04uyYKJwZPoUIbiKeFhDZCfDbnSs8QidcXNT+EIWm5TqveYCRqcpN3prdZsG4rp58ImdPZXmeKQQ==
   optionalDependencies:
-    "@img/sharp-libvips-linux-x64" "1.3.4"
+    "@img/sharp-libvips-linux-x64" "1.3.5"
 
-"@img/sharp-linuxmusl-arm64@0.35.5":
-  version "0.35.5"
-  resolved "https://registry.npmmirror.com/@img/sharp-linuxmusl-arm64/-/sharp-linuxmusl-arm64-0.35.5.tgz#92d0904211086d10bd3c929de715dd8a81fa7268"
-  integrity sha512-9HbMclmI1zlNkFRs3z9/eBtDjfD0sGlrX1z6b1qwmiFY5ElDLh4BC0LPBdVp7z1DXFiKlIcznf+ZlsuZzLxQqg==
+"@img/sharp-linuxmusl-arm64@0.35.6":
+  version "0.35.6"
+  resolved "https://registry.npmjs.org/@img/sharp-linuxmusl-arm64/-/sharp-linuxmusl-arm64-0.35.6.tgz#152784a80e21620b070c6f49c5db90cfede283c4"
+  integrity sha512-1Zm1Fls7MArY5PYUDb9NXjm12oKCmhMoT0gd2u+gIzzXURtEe00Z7iBOYmgHmeSOk2vnQt1mQ73wvnRoWLT5Ag==
   optionalDependencies:
-    "@img/sharp-libvips-linuxmusl-arm64" "1.3.4"
+    "@img/sharp-libvips-linuxmusl-arm64" "1.3.5"
 
-"@img/sharp-linuxmusl-x64@0.35.5":
-  version "0.35.5"
-  resolved "https://registry.npmmirror.com/@img/sharp-linuxmusl-x64/-/sharp-linuxmusl-x64-0.35.5.tgz#1d146eab6dfcdc6429f29b032b8bc3f0180b6d80"
-  integrity sha512-4KOphqB035HrVdqLZfCgMzzERrQkkzOwRhl4OAkRO1YCldbaFjySXMaK534Mo0V+LndnlJk+sbUyLeU0ULyD1A==
+"@img/sharp-linuxmusl-x64@0.35.6":
+  version "0.35.6"
+  resolved "https://registry.npmjs.org/@img/sharp-linuxmusl-x64/-/sharp-linuxmusl-x64-0.35.6.tgz#75ebaea68cee152f40d61ff30ef01efab2d7c001"
+  integrity sha512-PW4giS1EckJ9xRssMaqByoapbipIlHqeisneFxzyMfe6DzWm7l0n7P/6pYXisNKVG0YCLpGi2O7SHlap0qn7Fg==
   optionalDependencies:
-    "@img/sharp-libvips-linuxmusl-x64" "1.3.4"
+    "@img/sharp-libvips-linuxmusl-x64" "1.3.5"
 
-"@img/sharp-wasm32@0.35.5":
-  version "0.35.5"
-  resolved "https://registry.npmmirror.com/@img/sharp-wasm32/-/sharp-wasm32-0.35.5.tgz#5369559c3a4c32e08ce92b6ffba2434175a45a62"
-  integrity sha512-Ptsga1su4tQx+LLF1ECS9U6nz5kmrXKo6XVbtR48Ke3ZRxxgaWBu7IDtEe1quo8hiupwm6WFqxVlXaSf7IINGQ==
+"@img/sharp-wasm32@0.35.6":
+  version "0.35.6"
+  resolved "https://registry.npmjs.org/@img/sharp-wasm32/-/sharp-wasm32-0.35.6.tgz#b1a8f09b8cb6494448ce4a63d3c1f8902968d088"
+  integrity sha512-rHnklXQRJbyqcbSXK6mKSep9M9XM70xtiYQfwmlgzlWDgXutzvDXRL8Si2lYleuypW1VENqZoupsiKJEaS0kjg==
   dependencies:
     "@emnapi/runtime" "^1.11.3"
 
-"@img/sharp-webcontainers-wasm32@0.35.5":
-  version "0.35.5"
-  resolved "https://registry.npmmirror.com/@img/sharp-webcontainers-wasm32/-/sharp-webcontainers-wasm32-0.35.5.tgz#3674eddf41eb85d0e92896d7da01ca00310256b9"
-  integrity sha512-hfhF/FmoQyTUkA0bIKFOtw536BQSeBMe6BF6QyWlrPxT754+TFLaZ7sKKTfvvM0yJgKgaYTwnFCIZ/GuDw5SUA==
+"@img/sharp-webcontainers-wasm32@0.35.6":
+  version "0.35.6"
+  resolved "https://registry.npmjs.org/@img/sharp-webcontainers-wasm32/-/sharp-webcontainers-wasm32-0.35.6.tgz#415aaba264014d4f1365b6522ca72a44caf0efb6"
+  integrity sha512-N7Bw58M1wpNGLdW7i0PQ79Mrp9btFePJEee68kD1ucxBcMbEwbQHGrzClqDZ1S7eNDK5LuSqs661VwW9LilAlA==
   dependencies:
-    "@img/sharp-wasm32" "0.35.5"
+    "@img/sharp-wasm32" "0.35.6"
 
-"@img/sharp-win32-arm64@0.35.5":
-  version "0.35.5"
-  resolved "https://registry.npmmirror.com/@img/sharp-win32-arm64/-/sharp-win32-arm64-0.35.5.tgz#e3c94326eb0a46ade843b84cf50a3917b79d323f"
-  integrity sha512-X4t7g+7ZA5DKblCBEXGjUqqemj4vczING/5viFwAL8h4N3qYeyjwdCvRLHi4EdOUI+2Z7UFlp1VM+p/AuEtm6Q==
+"@img/sharp-win32-arm64@0.35.6":
+  version "0.35.6"
+  resolved "https://registry.npmjs.org/@img/sharp-win32-arm64/-/sharp-win32-arm64-0.35.6.tgz#e952350549622487d7952b386942d109cda52736"
+  integrity sha512-KpzGhqW+gri4DQI2qWNSWFluXyX6Ads+9I+zAvfTzBJGPV77M8fx7pNSrt/U9LiYpgQwLFxINl0QpKckYD5h3A==
 
-"@img/sharp-win32-ia32@0.35.5":
-  version "0.35.5"
-  resolved "https://registry.npmmirror.com/@img/sharp-win32-ia32/-/sharp-win32-ia32-0.35.5.tgz#cc5dac453dc3500aac2e63f182b952af0d437bc1"
-  integrity sha512-5Zm82LoBc43nhwNybZlG7Y1KO//Zhsn306fQl29ZOuStHLGTo3BWL83q3cznX0poxSAMuYL1On/BHBxkBeKr6A==
+"@img/sharp-win32-ia32@0.35.6":
+  version "0.35.6"
+  resolved "https://registry.npmjs.org/@img/sharp-win32-ia32/-/sharp-win32-ia32-0.35.6.tgz#3b84f54536aa8cd96474173d5f0d7d0700047e47"
+  integrity sha512-c/6yly6sQDY0C4f95WJ798K6pkzVETMrxCoWeaZAS7G/GKdQAgJXZZ410KhTle0xsmVYn1APJgiuSERRIgX4FQ==
 
-"@img/sharp-win32-x64@0.35.5":
-  version "0.35.5"
-  resolved "https://registry.npmmirror.com/@img/sharp-win32-x64/-/sharp-win32-x64-0.35.5.tgz#1785356b8cb396e58430e03865281280acb818b1"
-  integrity sha512-x76eH0vEiHlcMQu8Y8IenntaACtddpT6W0wmXtWrnKcnKI7ME5DdgqhAD6SEWOEl1v2zDvkZDhFA9KnURwpfqg==
+"@img/sharp-win32-x64@0.35.6":
+  version "0.35.6"
+  resolved "https://registry.npmjs.org/@img/sharp-win32-x64/-/sharp-win32-x64-0.35.6.tgz#3788d015edcd28f921bc636c863fad83c9654637"
+  integrity sha512-EUgDbmorr4LYwGXHxhioVad3HkCu3kFVuuDzIQqEKrk6XwOCxXEIgqQchMdZpzfb1rnWLa/jDlC2ZLU5hz6zNQ==
 
-"@isaacs/nonrecursive-glob-match@^1.1.0":
-  version "1.1.0"
-  resolved "https://registry.npmmirror.com/@isaacs/nonrecursive-glob-match/-/nonrecursive-glob-match-1.1.0.tgz#b1d69b8938aab4c292f7fde628c47dc1dbd737ef"
-  integrity sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==
+"@isaacs/nonrecursive-glob-match@^1.1.8":
+  version "1.1.9"
+  resolved "https://registry.npmjs.org/@isaacs/nonrecursive-glob-match/-/nonrecursive-glob-match-1.1.9.tgz#6e63c958c88f35333f78206f7c8660e2ea374de3"
+  integrity sha512-uXuV6TxU6czn7KUFnzIMwFCv4WJjOQWFViuBHIagewb5IVG4wvziEE6PIecZ68onEFrvfIRFoI1CqsQrKnC3tA==
 
 "@jridgewell/gen-mapping@^0.3.12", "@jridgewell/gen-mapping@^0.3.5":
   version "0.3.13"
@@ -635,58 +642,130 @@
   dependencies:
     "@tybys/wasm-util" "^0.10.3"
 
-"@next/env@16.4.6":
-  version "16.4.6"
-  resolved "https://registry.npmmirror.com/@next/env/-/env-16.4.6.tgz#a3417875856d1d28cd276a9b6581cc18e09410ff"
-  integrity sha512-SunBjJ6t+oBtecS3dTjdVuMhUogP5wD/vrGL5EVuQYM1iS4O5ilL51HkiJ3sPjMzRHiCChvr4dbaSJbR7F3lxA==
+"@next/env@16.5.3":
+  version "16.5.3"
+  resolved "https://registry.npmjs.org/@next/env/-/env-16.5.3.tgz#2e68c08d33fa527417df96c4a30b03c1ae627198"
+  integrity sha512-nbG6LWUHzmaOmclRdHMWDlSUXqnCcYGlnDjSWCWt5YeuKNsRec3GQaBuG6mdK1lDYPnGTm6eurl7qbI4rwadwA==
 
-"@next/eslint-plugin-next@16.4.6":
-  version "16.4.6"
-  resolved "https://registry.npmmirror.com/@next/eslint-plugin-next/-/eslint-plugin-next-16.4.6.tgz#f000e4f3ca18ecc08b7ffc2a7413d1208aa159c9"
-  integrity sha512-HdqERVOafOD8JaUSAkwf9aSu/1rsHlkN8C5GcXYBH3C/z1MxBhZFxB5rz/xqMMRiIj7r9tIv8OCLQ9JWUxCvWA==
+"@next/eslint-plugin-next@16.5.3":
+  version "16.5.3"
+  resolved "https://registry.npmjs.org/@next/eslint-plugin-next/-/eslint-plugin-next-16.5.3.tgz#af043075b96e84cc98eaea03272686459647dace"
+  integrity sha512-n4h3UnNTOGCuab2o9msLmXKU/mWU8dkUeNzsVdq0tgRBgY3vvhR1W01vE3TfUkqvZdDnLQPd9WW4WjVgGRiqpw==
   dependencies:
     "@eslint-community/eslint-utils" "4.9.1"
     fast-glob "3.3.1"
 
-"@next/swc-darwin-arm64@16.4.6":
-  version "16.4.6"
-  resolved "https://registry.npmmirror.com/@next/swc-darwin-arm64/-/swc-darwin-arm64-16.4.6.tgz#12ef59eb2a31f4320d7b8d2b26d98c6442cd8cc9"
-  integrity sha512-kJ4VVZkley17xKaJx72QN2IBqjrj7zenCQZaUF0l9ShS/1Mt2kW4+Z5KGG6vgr3L/J562xTOizVyM1iA/u5nlg==
+"@next/safe-image-optimization-darwin-arm64@0.0.5":
+  version "0.0.5"
+  resolved "https://registry.npmjs.org/@next/safe-image-optimization-darwin-arm64/-/safe-image-optimization-darwin-arm64-0.0.5.tgz#3570ffe77f489010c32a6ec78459416b8d9eb5dd"
+  integrity sha512-eLmNqQUXb15/Rxdax/VJAgumutFqlSs5pcWYFYv/34UXaI9uTaguhBcPCkSlJWzrpmtLhDWR/iF86efmmcglJA==
 
-"@next/swc-darwin-x64@16.4.6":
-  version "16.4.6"
-  resolved "https://registry.npmmirror.com/@next/swc-darwin-x64/-/swc-darwin-x64-16.4.6.tgz#659bef508bfa7bc644d6449904a20cbee690dbd3"
-  integrity sha512-eIPGZIqC+8JKaeZmvnCANJQF4xWkkHqSnAAajtFxgwDMAOnCgxNvP52SeWZ41PyVwoe+Le/NQuZSaQ8j7YshSA==
+"@next/safe-image-optimization-darwin-x64@0.0.5":
+  version "0.0.5"
+  resolved "https://registry.npmjs.org/@next/safe-image-optimization-darwin-x64/-/safe-image-optimization-darwin-x64-0.0.5.tgz#4df62cd7f3328cdca28c7134148357808568335c"
+  integrity sha512-SpqHyvCK+jtk3M+59OVW03TMhBzTiCIUBsXyRljwywbY55TaihFHeh0LbIxEx4jICQ/bSP/WtaD4CzBjYqU8Jg==
 
-"@next/swc-linux-arm64-gnu@16.4.6":
-  version "16.4.6"
-  resolved "https://registry.npmmirror.com/@next/swc-linux-arm64-gnu/-/swc-linux-arm64-gnu-16.4.6.tgz#efec64c2f4ad4270416ddd3c1a30eb87b33db18a"
-  integrity sha512-9nI6O8vvczH2D9ZNdMGqb/3NuT15T9ksOZnAmx9/gjF2cOi74+xxyf1Hk96uIMfm14c9y6wHeBq6SH8g6udvcA==
+"@next/safe-image-optimization-freebsd-wasm@0.0.5":
+  version "0.0.5"
+  resolved "https://registry.npmjs.org/@next/safe-image-optimization-freebsd-wasm/-/safe-image-optimization-freebsd-wasm-0.0.5.tgz#7223e9747222eccdf6ab882684a596170f78bb70"
+  integrity sha512-S/xpJgpT896h4810OAeeuktMUvpYZkufyZNmtJt1IqJ//0a/nRrDjS8gN2UZZqkdiZ26mGYQCxBj8TpObcDzHg==
 
-"@next/swc-linux-arm64-musl@16.4.6":
-  version "16.4.6"
-  resolved "https://registry.npmmirror.com/@next/swc-linux-arm64-musl/-/swc-linux-arm64-musl-16.4.6.tgz#f7f663ebc7210dc360d44a3d85e0bb79af5931c5"
-  integrity sha512-7/qPhTxDp2ScluOJOhLuhWmlA17o1yZ0SIgpISBCpBxXgtnK4+KGywBpFkfLPiU1rnSM1faFGzYkH6i7JdTrqA==
+"@next/safe-image-optimization-linux-arm64-gnu@0.0.5":
+  version "0.0.5"
+  resolved "https://registry.npmjs.org/@next/safe-image-optimization-linux-arm64-gnu/-/safe-image-optimization-linux-arm64-gnu-0.0.5.tgz#7eeb3c0516286478d8502046cc906a5ffab3dddb"
+  integrity sha512-pZYheG6IhQq12VBIdLtUAtbq1yPNzNQEYfqZJXqtQ1+P19rejv44Wxrtfe3JaAciOo+UTXeM+rS9FICrwWJ7/w==
 
-"@next/swc-linux-x64-gnu@16.4.6":
-  version "16.4.6"
-  resolved "https://registry.npmmirror.com/@next/swc-linux-x64-gnu/-/swc-linux-x64-gnu-16.4.6.tgz#1bc1c10eb94808f526333e03950e11fb0cd83ae6"
-  integrity sha512-oOpbNa8XOW1qCGd9VvzC4fbkkRxEls7/WI6tz+YHC0xRA7KpV1U7DrAnCPjzVyOk/karzWEepCOcTIDmwK8FwQ==
+"@next/safe-image-optimization-linux-arm64-musl@0.0.5":
+  version "0.0.5"
+  resolved "https://registry.npmjs.org/@next/safe-image-optimization-linux-arm64-musl/-/safe-image-optimization-linux-arm64-musl-0.0.5.tgz#cc9dac61ba22c400c51c5e2c81b9877c708db0eb"
+  integrity sha512-g2lSdTmpnU2ULugbJtNhzhV669YSpPY6byzu7YV/7qV03jbqagfH8P4YimUAsh19WXNqggSYbdR1UlQ//z1n1Q==
 
-"@next/swc-linux-x64-musl@16.4.6":
-  version "16.4.6"
-  resolved "https://registry.npmmirror.com/@next/swc-linux-x64-musl/-/swc-linux-x64-musl-16.4.6.tgz#15d014065483233623d1126f5e94fc599bdb5ec1"
-  integrity sha512-aM8CZ+OR2EwXaAYw7KGkW2GDmNDsLBIRe1MMRZCJPTdw/xhTD0IMUVO4sf3KqrzuRouGzwwLZn34+gFeVXiUQA==
+"@next/safe-image-optimization-linux-riscv64-gnu@0.0.5":
+  version "0.0.5"
+  resolved "https://registry.npmjs.org/@next/safe-image-optimization-linux-riscv64-gnu/-/safe-image-optimization-linux-riscv64-gnu-0.0.5.tgz#f9bf84933ca1649f4128e6a30b9503195d0c348c"
+  integrity sha512-N1R6Dznkh17P0YMNCBQ51L92wEsiDP9aN8XyscAl0oCV7wUopTKLK48FY7WQRNh24jwmOOUDW7IN+QL5ULN8TA==
 
-"@next/swc-win32-arm64-msvc@16.4.6":
-  version "16.4.6"
-  resolved "https://registry.npmmirror.com/@next/swc-win32-arm64-msvc/-/swc-win32-arm64-msvc-16.4.6.tgz#150f6424c2e7ee31b14be5937d5596ed60cd3278"
-  integrity sha512-U0p7/tEtqvHX2crhd841CDwKtp5CFkKXVjOhmfccR3Pvp64sj8KBwRqsvltqLOwVBbj0NtkxwXSDpEHYGbxeXQ==
+"@next/safe-image-optimization-linux-x64-gnu@0.0.5":
+  version "0.0.5"
+  resolved "https://registry.npmjs.org/@next/safe-image-optimization-linux-x64-gnu/-/safe-image-optimization-linux-x64-gnu-0.0.5.tgz#a902260008a0b278686e8f0531b882829f1382ef"
+  integrity sha512-rxBGESBTQdfisRmo+FgeQCVlPW5MQNLG3A6SSRsXNvQKO7K94jeVcauKNC/q1XVLbLxESBIyCEl8Gn766IqZiw==
 
-"@next/swc-win32-x64-msvc@16.4.6":
-  version "16.4.6"
-  resolved "https://registry.npmmirror.com/@next/swc-win32-x64-msvc/-/swc-win32-x64-msvc-16.4.6.tgz#78d5010d48e4d73073d62d4a085025ad59965595"
-  integrity sha512-3ZG15/5WIdlTQsIEvc9sPTTSL5XFrlLklIKmfF4fwsDnoAhu6NcBDXsk3mbGxNyo6aVLEGex+fHCv2MahY7a9g==
+"@next/safe-image-optimization-linux-x64-musl@0.0.5":
+  version "0.0.5"
+  resolved "https://registry.npmjs.org/@next/safe-image-optimization-linux-x64-musl/-/safe-image-optimization-linux-x64-musl-0.0.5.tgz#533d24009f596f02843561411f5623fb7f611c31"
+  integrity sha512-KEi4amkdIZWcjhs8p1oadtcyYMJFczwgmv3yuwoCFevOf1X2Xz0nkM1zu6HFnwOUQMqnzpMaDccxBkGovbPqtg==
+
+"@next/safe-image-optimization-webcontainers-wasm@0.0.5":
+  version "0.0.5"
+  resolved "https://registry.npmjs.org/@next/safe-image-optimization-webcontainers-wasm/-/safe-image-optimization-webcontainers-wasm-0.0.5.tgz#41114e014d164fad931fdf2b5949022802059171"
+  integrity sha512-IhmSJ+5fTIVQW8bWqtviIQo43RZuiVmoJaCOB86Bi2tRrov1GdrFOvA9dboUJXy4sgCy38wxt2Ea0aLWLhG1+w==
+
+"@next/safe-image-optimization-win32-arm64-msvc@0.0.5":
+  version "0.0.5"
+  resolved "https://registry.npmjs.org/@next/safe-image-optimization-win32-arm64-msvc/-/safe-image-optimization-win32-arm64-msvc-0.0.5.tgz#29d3639fef5bda2152bdb381a0713a22bfd951ac"
+  integrity sha512-P1NN2LzIXhZ79/F5VP+BURACSoqF7UnGT9Xm8fGFg4SHFRjxA3kT0czdEPkSkYOnNtpcUc5G4gkONBV9nTT4kQ==
+
+"@next/safe-image-optimization-win32-x64-msvc@0.0.5":
+  version "0.0.5"
+  resolved "https://registry.npmjs.org/@next/safe-image-optimization-win32-x64-msvc/-/safe-image-optimization-win32-x64-msvc-0.0.5.tgz#3eac61d4577b4f1bebb7cebc0583266c850ac5c3"
+  integrity sha512-TgGf3u/dnGZnnHd+BPBnZC80Uj7qt5ZGVF8sH2yc5+qTPZZERnqAhLW2/r6KTCdf/E0dIJWmka7KYOtyF5zqjw==
+
+"@next/safe-image-optimization@0.0.5":
+  version "0.0.5"
+  resolved "https://registry.npmjs.org/@next/safe-image-optimization/-/safe-image-optimization-0.0.5.tgz#c42acb2e9d48d8fca6c4e330ba61e911b7b516f1"
+  integrity sha512-KlYlGEYo8Jc80n00QN9d2UALO5V92sk8/b7iR1/AFgVEtmU+gXK5OWCSBIt+a3+jUPe4clOXEi8LaQuXVKEbLw==
+  optionalDependencies:
+    "@next/safe-image-optimization-darwin-arm64" "0.0.5"
+    "@next/safe-image-optimization-darwin-x64" "0.0.5"
+    "@next/safe-image-optimization-freebsd-wasm" "0.0.5"
+    "@next/safe-image-optimization-linux-arm64-gnu" "0.0.5"
+    "@next/safe-image-optimization-linux-arm64-musl" "0.0.5"
+    "@next/safe-image-optimization-linux-riscv64-gnu" "0.0.5"
+    "@next/safe-image-optimization-linux-x64-gnu" "0.0.5"
+    "@next/safe-image-optimization-linux-x64-musl" "0.0.5"
+    "@next/safe-image-optimization-webcontainers-wasm" "0.0.5"
+    "@next/safe-image-optimization-win32-arm64-msvc" "0.0.5"
+    "@next/safe-image-optimization-win32-x64-msvc" "0.0.5"
+
+"@next/swc-darwin-arm64@16.5.3":
+  version "16.5.3"
+  resolved "https://registry.npmjs.org/@next/swc-darwin-arm64/-/swc-darwin-arm64-16.5.3.tgz#d8620c1f5bfb47a221cec4d2f4d6f2db865304b7"
+  integrity sha512-xo53+fVGnnL/jeFeLj0UvT9b1DV7g7MMok5prtyeyfZTITRXwEJCTZbD1i1GMB/imHrhgdRHoPyo7fZKxmIb4w==
+
+"@next/swc-darwin-x64@16.5.3":
+  version "16.5.3"
+  resolved "https://registry.npmjs.org/@next/swc-darwin-x64/-/swc-darwin-x64-16.5.3.tgz#e874859dc8a137f506a534ce02bd0927c7fd696a"
+  integrity sha512-UvvF2wy1pJ/wWflVN5JyfGv2LZjJis9DkubPA3sEtEs6VQ6iYYycmCo4E90BluPY18QVm6cBgRShrpMAKpzzkA==
+
+"@next/swc-linux-arm64-gnu@16.5.3":
+  version "16.5.3"
+  resolved "https://registry.npmjs.org/@next/swc-linux-arm64-gnu/-/swc-linux-arm64-gnu-16.5.3.tgz#9b1be62d570a7e154c333f906bbb28bf689f7187"
+  integrity sha512-WkT2WuWhFtTstXYxzg+v3tHkZb/+9ju4+ymnkUfcVGEFq7/gMFHTkgytLeirT8H9F3sHPvruCqIvrjfDoK2zTg==
+
+"@next/swc-linux-arm64-musl@16.5.3":
+  version "16.5.3"
+  resolved "https://registry.npmjs.org/@next/swc-linux-arm64-musl/-/swc-linux-arm64-musl-16.5.3.tgz#ac1664d0f85ce55c879af7c93499aab5394e3ce9"
+  integrity sha512-SE6N1V+VNpyubI5A0ubBsFs2KLqyUoGLWdR79Wbm5K1xyzOO/37LbYREyQ+8DZtkZajTqDd0trj/9WMV7NNb7g==
+
+"@next/swc-linux-x64-gnu@16.5.3":
+  version "16.5.3"
+  resolved "https://registry.npmjs.org/@next/swc-linux-x64-gnu/-/swc-linux-x64-gnu-16.5.3.tgz#fb4dc9733c3d7d135b62c292faf97da3017e4bcc"
+  integrity sha512-a4NaZ57dpkNJdm82l+tzHht5LzPuM5zlHQ1dQfBAP2WMNSREJc9DGI34QHCHuKb6i5CrrvtG0nyaeTTdZoMLMA==
+
+"@next/swc-linux-x64-musl@16.5.3":
+  version "16.5.3"
+  resolved "https://registry.npmjs.org/@next/swc-linux-x64-musl/-/swc-linux-x64-musl-16.5.3.tgz#2e0d391ab42d841ea457d7ce23425476e0d735a0"
+  integrity sha512-fTRp3ylpYTflgPS0mK5JI0zQVpux2wO8plcuXA/NUb1QsvfGejG4uQREWtiGLwYePQy12UL/QbtUEUXPEbCC1Q==
+
+"@next/swc-win32-arm64-msvc@16.5.3":
+  version "16.5.3"
+  resolved "https://registry.npmjs.org/@next/swc-win32-arm64-msvc/-/swc-win32-arm64-msvc-16.5.3.tgz#da6b6ddf4c871a6e4e9abc69d1e9a2e53fb22802"
+  integrity sha512-zcyCKbHd5ICLWYVSxZlbexmkMsnMk0p+1n7/ZU2YiVOQ1A/hYBuxcJJxNBzb+DyTn09hxSpFiO7psgbBT0dxNg==
+
+"@next/swc-win32-x64-msvc@16.5.3":
+  version "16.5.3"
+  resolved "https://registry.npmjs.org/@next/swc-win32-x64-msvc/-/swc-win32-x64-msvc-16.5.3.tgz#7f48db97206960361866862daf3ba1a86e250da9"
+  integrity sha512-TwnpMTU8jLdN/bPCQpCebVV/8piHpVtp8hbKWoowMWNJnclFgWAgO9kfdqiFTes8E7CofNZSgOL6rgHh8NodUA==
 
 "@nodelib/fs.scandir@2.1.5":
   version "2.1.5"
@@ -858,20 +937,29 @@
     "@rc-component/util" "^1.9.0"
     clsx "^2.1.1"
 
-"@rc-component/drawer@~1.4.3":
-  version "1.4.3"
-  resolved "https://registry.npmmirror.com/@rc-component/drawer/-/drawer-1.4.3.tgz#b196f9e46f5de1eb9d1c36b1449430c73cbb3d1c"
-  integrity sha512-7gqhmv9K4VQnpOR8JQfwBU2QxgjeRP/1MroKqXg7CDvrt8dghIpQ9ungD9JlrAlpyYmV4ziwRZeyc2ks++9L4g==
+"@rc-component/drawer@~1.4.4":
+  version "1.4.4"
+  resolved "https://registry.npmjs.org/@rc-component/drawer/-/drawer-1.4.4.tgz#426fa3f99552122ca0786c53e117571d1e479e3d"
+  integrity sha512-UbFpM1rZu8a6dEFoCJrNg4gF+9QBTErie0Uggm/CEK6EfsCfFFvgKK/6VEE8b0jF+3iGKG9TqC8pXBfAYFmmgQ==
   dependencies:
     "@rc-component/motion" "^1.1.4"
     "@rc-component/portal" "^2.1.3"
     "@rc-component/util" "^1.11.1"
     clsx "^2.1.1"
 
-"@rc-component/dropdown@~2.0.0", "@rc-component/dropdown@~2.0.1":
+"@rc-component/dropdown@~2.0.0":
   version "2.0.1"
   resolved "https://registry.npmmirror.com/@rc-component/dropdown/-/dropdown-2.0.1.tgz#7736f5d7cffe1e4996f71065205d9fb3fb02d6d3"
   integrity sha512-ZZncN8mWNbC5U+YAUQUNXT/R5gOF7HxplEnK979CGjVVLvfp/ULb8IqE8sLU8bKVk7oWqv8cAt4DL0iGoGvNrA==
+  dependencies:
+    "@rc-component/trigger" "^3.0.0"
+    "@rc-component/util" "^1.11.1"
+    clsx "^2.1.1"
+
+"@rc-component/dropdown@~2.0.2":
+  version "2.0.2"
+  resolved "https://registry.npmjs.org/@rc-component/dropdown/-/dropdown-2.0.2.tgz#467b6d3c4477e036a977dda0481d19fb22d73954"
+  integrity sha512-4qdxObernGD8+TVA87f3N0TrsQJXvogzCBlqVxKwnO6YBcavx10V4AOBe6EDyI/X+cTfLnSuDzLQOKoxgIepmQ==
   dependencies:
     "@rc-component/trigger" "^3.0.0"
     "@rc-component/util" "^1.11.1"
@@ -886,9 +974,9 @@
     "@rc-component/util" "^1.11.1"
     clsx "^2.1.1"
 
-"@rc-component/image@~1.10.0":
+"@rc-component/image@~1.10.1":
   version "1.10.1"
-  resolved "https://registry.npmmirror.com/@rc-component/image/-/image-1.10.1.tgz#f49cb658bb874d85cbf1dc14d32cea6cd591f3ad"
+  resolved "https://registry.npmjs.org/@rc-component/image/-/image-1.10.1.tgz#f49cb658bb874d85cbf1dc14d32cea6cd591f3ad"
   integrity sha512-7sTn7OPKersX02jCp+iLyE4rjz1A6OS2UJKBJLAL+bdFPSC3wP9DC546ZMVroCeG8n2p2dq8/Jt4latiA1xF9g==
   dependencies:
     "@rc-component/motion" "^1.0.0"
@@ -896,16 +984,16 @@
     "@rc-component/util" "^1.13.0"
     clsx "^2.1.1"
 
-"@rc-component/input-number@~1.8.0":
-  version "1.8.0"
-  resolved "https://registry.npmmirror.com/@rc-component/input-number/-/input-number-1.8.0.tgz#b6d5de886f7bfca6cd67a6ed27e9d133a37a4c1e"
-  integrity sha512-6hyI17JGZ/P3LXEqDZ3fRmcdNVTAS6aBbZ/cvKu0xCz3v3IF5t8OxCddjy/oSCSBcu+iLh878BbHEgeqKBHQ3A==
+"@rc-component/input-number@~1.8.1":
+  version "1.8.1"
+  resolved "https://registry.npmjs.org/@rc-component/input-number/-/input-number-1.8.1.tgz#2b29ab03099ecaf066f31a6e810a0c2d9e6dedef"
+  integrity sha512-Tol6NOgw3gdMaquUv1KHid3SQl9SXpZLMsTl6ZoP1ZlftOxhC9Tv6wnd+oqOIfWGYNtRRfbzYwQDDfbjAwBHCw==
   dependencies:
     "@rc-component/mini-decimal" "^1.1.1"
     "@rc-component/util" "^1.14.0"
     clsx "^2.1.1"
 
-"@rc-component/input@~1.4.1":
+"@rc-component/input@~1.4.1", "@rc-component/input@~1.4.2":
   version "1.4.2"
   resolved "https://registry.npmmirror.com/@rc-component/input/-/input-1.4.2.tgz#34184f1dc123a1b0808c3ca6be05102277362bac"
   integrity sha512-aB6sGF9uWqSi+C9us/Fk5KG5dOiQbA+5xqGHIO7bDF/FuwZjOa3/P1Xyk255dRnzEJS3qYXa/LJV8ARvgJmNHw==
@@ -914,10 +1002,10 @@
     "@rc-component/util" "^1.14.0"
     clsx "^2.1.1"
 
-"@rc-component/listy@~1.4.0":
-  version "1.4.0"
-  resolved "https://registry.npmmirror.com/@rc-component/listy/-/listy-1.4.0.tgz#9650402465cdd5577286c5eb8d7ad2cd4f8a0e3b"
-  integrity sha512-enNtH2D3nU00qqP+YFxG3V3rnaXpN6HecFUIc/Q5SjxFmg8Ab20os1odn90Bam5y+ZIiOh52HUqvu4HwZv8pkQ==
+"@rc-component/listy@~1.5.0":
+  version "1.5.0"
+  resolved "https://registry.npmjs.org/@rc-component/listy/-/listy-1.5.0.tgz#69d57a1e14fbc211f4e97926d99b5962857c9428"
+  integrity sha512-CaasGzuolTQ7GtE8iA8vDXh5DESb3AsA+3SsxOj1P24q4vRwl83r5aNfa8gEduwfmLnxsOm74MxGhC15Bk1MkA==
   dependencies:
     "@rc-component/motion" "^1.1.4"
     "@rc-component/portal" "^2.0.0"
@@ -937,7 +1025,7 @@
     "@rc-component/util" "^1.14.0"
     clsx "^2.1.1"
 
-"@rc-component/menu@~1.6.0", "@rc-component/menu@~1.6.2":
+"@rc-component/menu@~1.6.0", "@rc-component/menu@~1.6.3":
   version "1.6.3"
   resolved "https://registry.npmmirror.com/@rc-component/menu/-/menu-1.6.3.tgz#5e1186fbecef7dbeec3740f88c49bf68210d9d70"
   integrity sha512-EIwGzPgJqIPx4J5FQLGVgP0iKDzatddIb8gOxvUmGzGptB0XPEQ3svGGTLUv107nhBbaHxxhhASWlt2IVXCi7w==
@@ -963,9 +1051,9 @@
     "@rc-component/util" "^1.11.1"
     clsx "^2.1.1"
 
-"@rc-component/mutate-observer@^2.0.1":
+"@rc-component/mutate-observer@^2.0.2":
   version "2.0.2"
-  resolved "https://registry.npmmirror.com/@rc-component/mutate-observer/-/mutate-observer-2.0.2.tgz#3afe298a6523a8cf6bd4a704b6958acc3568b2cb"
+  resolved "https://registry.npmjs.org/@rc-component/mutate-observer/-/mutate-observer-2.0.2.tgz#3afe298a6523a8cf6bd4a704b6958acc3568b2cb"
   integrity sha512-j1pZl4KViPS7pRbCj7fKf65H+SyiaE+5i1V7H+YwrF4wK3uTaxo/6PwOoOq1Qgcr0gyyyIR43f2SVyNw3eDHZQ==
   dependencies:
     "@rc-component/util" "^1.13.0"
@@ -1031,12 +1119,12 @@
   dependencies:
     "@babel/runtime" "^7.24.7"
 
-"@rc-component/rate@~1.0.1":
-  version "1.0.1"
-  resolved "https://registry.npmmirror.com/@rc-component/rate/-/rate-1.0.1.tgz#836c3c0bea69047f4234383e2ce6ab83a02ee26a"
-  integrity sha512-bkXxeBqDpl5IOC7yL7GcSYjQx9G8H+6kLYQnNZWeBYq2OYIv1MONd6mqKTjnnJYpV0cQIU2z3atdW0j1kttpTw==
+"@rc-component/rate@~1.0.2":
+  version "1.0.2"
+  resolved "https://registry.npmjs.org/@rc-component/rate/-/rate-1.0.2.tgz#358d09208a788ed0b0c484d51255375d08cbe009"
+  integrity sha512-teUQ02Irg6Ho20JdnN7vstX+bPHwSBdVP/63lpGVJVuJPEfbK5sEjJ/rz8Rgfa7FYO2fRPKMUcKMrPcdQakzeQ==
   dependencies:
-    "@rc-component/util" "^1.3.0"
+    "@rc-component/util" "^1.11.1"
     clsx "^2.1.1"
 
 "@rc-component/resize-observer@^1.0.0", "@rc-component/resize-observer@^1.0.1", "@rc-component/resize-observer@^1.1.1", "@rc-component/resize-observer@^1.1.2":
@@ -1056,7 +1144,7 @@
     "@rc-component/util" "^1.11.1"
     clsx "^2.1.1"
 
-"@rc-component/select@~1.12.0":
+"@rc-component/select@~1.12.0", "@rc-component/select@~1.12.1":
   version "1.12.1"
   resolved "https://registry.npmmirror.com/@rc-component/select/-/select-1.12.1.tgz#9ffc03945d3f07fdb04f643c89d1d6410fe89ea7"
   integrity sha512-zI4wio/kg2PKonD2LZXlKX5grdAjU3ThpReuq3bseMUsEo2XXAAurGUNaXh5GYpoquGf8fJbQlNeB/ewXyQStQ==
@@ -1067,38 +1155,38 @@
     "@rc-component/virtual-list" "^1.2.0"
     clsx "^2.1.1"
 
-"@rc-component/slider@~1.2.1":
+"@rc-component/slider@~1.2.2":
   version "1.2.2"
-  resolved "https://registry.npmmirror.com/@rc-component/slider/-/slider-1.2.2.tgz#867f7cd6bc59dc1e43f2b275f6a6688e3a5bef95"
+  resolved "https://registry.npmjs.org/@rc-component/slider/-/slider-1.2.2.tgz#867f7cd6bc59dc1e43f2b275f6a6688e3a5bef95"
   integrity sha512-DrzJRjZVGK6N/zYKAsi6k1g1IwTxVSDUA7SzgzQ5IOJz1nY3kLtq70t0T0Pw5yOYi1LNlt0rzCWaFvZmYsX6Gw==
   dependencies:
     "@rc-component/util" "^1.13.0"
     clsx "^2.1.1"
 
-"@rc-component/steps@~1.2.3":
+"@rc-component/steps@~1.2.5":
   version "1.2.5"
-  resolved "https://registry.npmmirror.com/@rc-component/steps/-/steps-1.2.5.tgz#40ce9e46f578228e40db18b693210c5b0e71f388"
+  resolved "https://registry.npmjs.org/@rc-component/steps/-/steps-1.2.5.tgz#40ce9e46f578228e40db18b693210c5b0e71f388"
   integrity sha512-f0K114h0K2V7WaETEAPjwyo+ycL4+8OIz1x8WgqJCymeUJti4yT9eoFU8HMB0VVcvyoJ/iAHyYc9jMs/HtJeaw==
   dependencies:
     "@rc-component/util" "^1.13.0"
     clsx "^2.1.1"
 
-"@rc-component/switch@~1.0.3":
-  version "1.0.3"
-  resolved "https://registry.npmmirror.com/@rc-component/switch/-/switch-1.0.3.tgz#d6efa8a17ca9c35f0838321c1cfe0b9adb954523"
-  integrity sha512-Jgi+EbOBquje/XNdofr7xbJQZPYJP+BlPfR0h+WN4zFkdtB2EWqEfvkXJWeipflwjWip0/17rNbxEAqs8hVHfw==
+"@rc-component/switch@~1.0.4":
+  version "1.0.4"
+  resolved "https://registry.npmjs.org/@rc-component/switch/-/switch-1.0.4.tgz#029b6247717bb895f38f426f5b137ba7f2567732"
+  integrity sha512-tjs5udQJ9VIS379J0SETrZWCfQd+Y0jPVu04Th5x70iQj0xo1VlqM8+fXGV3Ska/0odK172fOhj4OhtF3ho3hg==
   dependencies:
-    "@rc-component/util" "^1.3.0"
+    "@rc-component/util" "^1.11.1"
     clsx "^2.1.1"
 
-"@rc-component/table@~1.12.0":
-  version "1.12.0"
-  resolved "https://registry.npmmirror.com/@rc-component/table/-/table-1.12.0.tgz#d4a8aa0a14f01764755c94a9c5b04ce203ba834a"
-  integrity sha512-uyrnUDucOKR7BeXRtw3v2CM/LkuXjbvFhM1+HFdUc11Vkfc4aEXgHjPXvi6jKK8NuS3Yt4wMgBuLVIRTPJoqwQ==
+"@rc-component/table@~1.12.1":
+  version "1.12.1"
+  resolved "https://registry.npmjs.org/@rc-component/table/-/table-1.12.1.tgz#8276b6314012a658c60561898cf6b547cff721b8"
+  integrity sha512-+Y81jY5LJ0y1YJuyWoEVl7OrvllDyZlJVTU13eDefXeVWf4XHo9ZlLCNYlu2Lj5CWr3Xh5Dw2MA+tBT+chNahQ==
   dependencies:
     "@rc-component/context" "^2.0.1"
     "@rc-component/resize-observer" "^1.0.0"
-    "@rc-component/util" "^1.11.1"
+    "@rc-component/util" "^1.13.0"
     "@rc-component/virtual-list" "^1.0.1"
     clsx "^2.1.1"
 
@@ -1114,18 +1202,18 @@
     "@rc-component/util" "^1.13.0"
     clsx "^2.1.1"
 
-"@rc-component/tooltip@~1.5.2":
-  version "1.5.2"
-  resolved "https://registry.npmmirror.com/@rc-component/tooltip/-/tooltip-1.5.2.tgz#616366cd797626b08fb134458468dd489d4949da"
-  integrity sha512-VLq4BclU3LgRe46g2hTr2bdsM8tFYs7dVwpuD88rPNNg4lCGe8mBSS4FiRzYzS+ffnZ46y4SI8KYKo9K7qBnhw==
+"@rc-component/tooltip@~1.5.3":
+  version "1.5.3"
+  resolved "https://registry.npmjs.org/@rc-component/tooltip/-/tooltip-1.5.3.tgz#bf287ce9506d8e4f6fccf92f71aefbdcc6498b68"
+  integrity sha512-d9vatWsuB5QVLKIZ63xKXRJJluaqSyJF/Ui752k1XEalXExKDCJvKOyoetg7dRssAmiSNoo9DeNjyaz/WlYAtA==
   dependencies:
     "@rc-component/trigger" "^3.10.0"
     "@rc-component/util" "^1.11.1"
     clsx "^2.1.1"
 
-"@rc-component/tour@~2.4.0":
+"@rc-component/tour@~2.4.1":
   version "2.4.1"
-  resolved "https://registry.npmmirror.com/@rc-component/tour/-/tour-2.4.1.tgz#c437bf5eb0fe60e0c06f0a2bfa8cbe66bb8eaf26"
+  resolved "https://registry.npmjs.org/@rc-component/tour/-/tour-2.4.1.tgz#c437bf5eb0fe60e0c06f0a2bfa8cbe66bb8eaf26"
   integrity sha512-E+4eLtT48an4wZaBHftLx277z4GHAyKn+XsfkEmSD2nFKk4lJdQBayYlsxwCpj4RAIbOx9BBikEI5Bf+K4LlCw==
   dependencies:
     "@rc-component/portal" "^2.2.0"
@@ -1286,12 +1374,10 @@
   resolved "https://registry.npmmirror.com/@swc/counter/-/counter-0.1.3.tgz#cc7463bd02949611c6329596fccd2b0ec782b0e9"
   integrity sha512-e2BR4lsJkkRlKZ/qCHPw9ZaSxc0MVUd7gtbtaB7aMvHeJVYe8sOB8DBZkP2DtISHGSku9sCK6T6cnY0CtXrOCQ==
 
-"@swc/helpers@0.5.23":
-  version "0.5.23"
-  resolved "https://registry.npmmirror.com/@swc/helpers/-/helpers-0.5.23.tgz#19287d0d86d962b111376039a50c792902c9a86a"
-  integrity sha512-5lSsMOTXURePglDfvuAQUqkGek9Hg2kksOYay2m0+XR++b2NWYL/4sWyuvVBIs8oKnJaxkdi9whaL/sqN13afw==
-  dependencies:
-    tslib "^2.8.0"
+"@swc/helpers@0.5.24":
+  version "0.5.24"
+  resolved "https://registry.npmjs.org/@swc/helpers/-/helpers-0.5.24.tgz#b1a41a35fcfb1413564981be1bab04b46168961b"
+  integrity sha512-6tcXo4kA8HgGO7AVmawB57RYi/piBPYVHVcO6dXjX+SZw8GoHmi262sp4v2Ha2kNP9Cx84qei27yT+fjS1lxgg==
 
 "@swc/types@^0.1.28":
   version "0.1.28"
@@ -1398,9 +1484,9 @@
     "@tailwindcss/oxide-win32-arm64-msvc" "4.3.5"
     "@tailwindcss/oxide-win32-x64-msvc" "4.3.5"
 
-"@tailwindcss/postcss@^4":
+"@tailwindcss/postcss@^4.3.5":
   version "4.3.5"
-  resolved "https://registry.npmmirror.com/@tailwindcss/postcss/-/postcss-4.3.5.tgz#0b3e820fc3105e965f243ccb5168437a2a820d7e"
+  resolved "https://registry.npmjs.org/@tailwindcss/postcss/-/postcss-4.3.5.tgz#0b3e820fc3105e965f243ccb5168437a2a820d7e"
   integrity sha512-FAV37Tlx9wBiT/hkfgVD0Q6CWsP2oUX3lf28nrfjW8+ksILjnpuFulUqWDfNR4/ZiEHHDRBX8DUTzD1Rys687A==
   dependencies:
     "@alloc/quick-lru" "^5.2.0"
@@ -1431,22 +1517,22 @@
   resolved "https://registry.npmmirror.com/@types/json5/-/json5-0.0.29.tgz#ee28707ae94e11d2b827bcbe5270bcea7f3e71ee"
   integrity sha512-dRLjCWHYg4oaA77cxO64oO+7JwCwnIzkZPdrrC71jQmQtlhM556pwKo5bUzqvZndkVbeFLIIi+9TC40JNF5hNQ==
 
-"@types/node@^24.19.4":
-  version "24.19.4"
-  resolved "https://registry.npmmirror.com/@types/node/-/node-24.19.4.tgz#0e3f4b1d395738577d4d0e08f9403b00eae8f3d4"
-  integrity sha512-s04odlR3ksJrLu7QLi+pddkWLD0RmSbcP9KuWn2/ozQKAp/YgwBC/6x9kJj8yAzZnGPfxePm7zm7nysVPCRagw==
+"@types/node@^24.19.5":
+  version "24.19.5"
+  resolved "https://registry.npmjs.org/@types/node/-/node-24.19.5.tgz#9d59aaf848a35c38390f90ea1530fdca328af174"
+  integrity sha512-ec/rFZqAUZi/EC7ULlCz+5PA1LhVyJRuKosNWxIwxqmTBl2s3HrNfHePxJboPKzzjPl4POoSp1b0bSyrjz2sRQ==
   dependencies:
     undici-types ">=7.24.0 <7.24.7"
 
-"@types/react-dom@^19":
+"@types/react-dom@^19.3.0":
   version "19.3.0"
-  resolved "https://registry.npmmirror.com/@types/react-dom/-/react-dom-19.3.0.tgz#90294a9266efd928a5266f2110d60d5dba5015d2"
+  resolved "https://registry.npmjs.org/@types/react-dom/-/react-dom-19.3.0.tgz#90294a9266efd928a5266f2110d60d5dba5015d2"
   integrity sha512-ZI7bU42mZXXKHn/qNLEw2IrbiINU7X5+vfgdixBHkCNpYWXjKgfQ/P+uyGb5CjOLB9UcnTeg3rylQtV2hym44Q==
 
-"@types/react@^19.3.3":
-  version "19.3.3"
-  resolved "https://registry.npmmirror.com/@types/react/-/react-19.3.3.tgz#eba04bdeb1862d66507c2b49ee23ab71d554cb04"
-  integrity sha512-K8uWpJc4teiuOPdiP1umjeA9rGMgVPiXuoL66fcS1QlwBT1WMqY8PORmub9FadopIs+RCW6siYEs7Lpq+vDlog==
+"@types/react@^19.3.4":
+  version "19.3.4"
+  resolved "https://registry.npmjs.org/@types/react/-/react-19.3.4.tgz#882a2b342cabbe05d451dad63be6d55bce579c2f"
+  integrity sha512-T+yZThgNTZ3fbdj82vUZZMO8JtHd6YiHXHhd65LkIyi8wrWmc3rMXgQsFM0M7AqNqkr+A0Yvvg9+Do6MlK5GbA==
   dependencies:
     csstype "^3.2.2"
 
@@ -1678,14 +1764,14 @@ ansi-styles@^4.1.0:
   dependencies:
     color-convert "^2.0.1"
 
-antd@^6:
-  version "6.7.2"
-  resolved "https://registry.npmmirror.com/antd/-/antd-6.7.2.tgz#517f668d25330bb729d2c7f1ed46e82e3b0330f0"
-  integrity sha512-pOYblXwhVNTUMpRcp2765YYW4i8aq8s3SOZYlP0I/ALI7l9zynXCfofLn+oaEezQeZlvFQFJXXmzK4qr0dXHLw==
+antd@^6.7.4:
+  version "6.7.4"
+  resolved "https://registry.npmjs.org/antd/-/antd-6.7.4.tgz#fbd6769dbdcee1ddd7366fb192da874847f21946"
+  integrity sha512-M0NVtaZBAweChBV8425omB+2paBnLHE0n/T8ONzVUKEtdz1EZHnWRV2WCH1tIv1GbR6GSOt6xt/cFrG7kJA6MA==
   dependencies:
     "@ant-design/colors" "^8.0.1"
     "@ant-design/cssinjs" "~2.1.2"
-    "@ant-design/cssinjs-utils" "^2.1.2"
+    "@ant-design/cssinjs-utils" "^2.1.3"
     "@ant-design/fast-color" "^3.0.1"
     "@ant-design/icons" "^6.3.4"
     "@ant-design/react-slick" "~2.0.0"
@@ -1695,33 +1781,33 @@ antd@^6:
     "@rc-component/collapse" "~1.3.0"
     "@rc-component/color-picker" "~3.1.1"
     "@rc-component/dialog" "~1.10.0"
-    "@rc-component/drawer" "~1.4.3"
-    "@rc-component/dropdown" "~2.0.1"
+    "@rc-component/drawer" "~1.4.4"
+    "@rc-component/dropdown" "~2.0.2"
     "@rc-component/form" "~1.8.6"
-    "@rc-component/image" "~1.10.0"
-    "@rc-component/input" "~1.4.1"
-    "@rc-component/input-number" "~1.8.0"
-    "@rc-component/listy" "~1.4.0"
+    "@rc-component/image" "~1.10.1"
+    "@rc-component/input" "~1.4.2"
+    "@rc-component/input-number" "~1.8.1"
+    "@rc-component/listy" "~1.5.0"
     "@rc-component/mentions" "~1.14.1"
-    "@rc-component/menu" "~1.6.2"
+    "@rc-component/menu" "~1.6.3"
     "@rc-component/motion" "^1.4.0"
-    "@rc-component/mutate-observer" "^2.0.1"
+    "@rc-component/mutate-observer" "^2.0.2"
     "@rc-component/notification" "~2.1.1"
     "@rc-component/pagination" "~1.7.0"
     "@rc-component/picker" "~1.17.0"
     "@rc-component/progress" "~1.1.0"
     "@rc-component/qrcode" "~2.0.0"
-    "@rc-component/rate" "~1.0.1"
+    "@rc-component/rate" "~1.0.2"
     "@rc-component/resize-observer" "^1.1.2"
     "@rc-component/segmented" "~1.4.0"
-    "@rc-component/select" "~1.12.0"
-    "@rc-component/slider" "~1.2.1"
-    "@rc-component/steps" "~1.2.3"
-    "@rc-component/switch" "~1.0.3"
-    "@rc-component/table" "~1.12.0"
+    "@rc-component/select" "~1.12.1"
+    "@rc-component/slider" "~1.2.2"
+    "@rc-component/steps" "~1.2.5"
+    "@rc-component/switch" "~1.0.4"
+    "@rc-component/table" "~1.12.1"
     "@rc-component/tabs" "~2.0.0"
-    "@rc-component/tooltip" "~1.5.2"
-    "@rc-component/tour" "~2.4.0"
+    "@rc-component/tooltip" "~1.5.3"
+    "@rc-component/tour" "~2.4.1"
     "@rc-component/tree" "~1.5.3"
     "@rc-component/tree-select" "~1.19.0"
     "@rc-component/trigger" "^3.10.1"
@@ -1730,7 +1816,6 @@ antd@^6:
     clsx "^2.1.1"
     dayjs "^1.11.11"
     scroll-into-view-if-needed "^3.2.1"
-    throttle-debounce "^5.0.2"
 
 argparse@^2.0.1:
   version "2.0.1"
@@ -2002,9 +2087,9 @@ convert-source-map@^2.0.0:
   integrity sha512-Kvp459HrV2FEJ1CAsi1Ku+MY3kasH19TFykTz2xWmMeq6bk2NU3XXvfJ+Q61m0xktWwt+1HSYf3JZsTms3aRJg==
 
 cross-spawn@^7.0.6:
-  version "7.0.6"
-  resolved "https://registry.npmmirror.com/cross-spawn/-/cross-spawn-7.0.6.tgz#8a58fe78f00dcd70c370451759dfbfaf03e8ee9f"
-  integrity sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==
+  version "7.1.2"
+  resolved "https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.1.2.tgz#3e2739b30512a074fd9d40681f087ec1dc961f43"
+  integrity sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==
   dependencies:
     path-key "^3.1.0"
     shebang-command "^2.0.0"
@@ -2276,12 +2361,12 @@ escape-string-regexp@^4.0.0:
   resolved "https://registry.npmmirror.com/escape-string-regexp/-/escape-string-regexp-4.0.0.tgz#14ba83a5d373e3d311e5afca29cf5bfad965bf34"
   integrity sha512-TtpcNJ3XAzx3Gq8sWRzJaVajRs0uVxA2YAkdb1jm2YkPz4G6egUFAyA3n5vtEIZefPk5Wa4UXbKuS5fKkJWdgA==
 
-eslint-config-next@16.4.6:
-  version "16.4.6"
-  resolved "https://registry.npmmirror.com/eslint-config-next/-/eslint-config-next-16.4.6.tgz#ccc86ea7b527f8206fa586e0de05a8372a3caac5"
-  integrity sha512-IBGGrVf9E6pL0NGL0hmeicVGeSyv1VEzIWq6IecDqkw+YFByhEtDJS9u1r6s6a1VxK6rssh69KyNFQUgfaacqw==
+eslint-config-next@16.5.3:
+  version "16.5.3"
+  resolved "https://registry.npmjs.org/eslint-config-next/-/eslint-config-next-16.5.3.tgz#ed7b2a08596827d191a69c2a93914f887563d867"
+  integrity sha512-MItL1xNBNFF9dakKh/m9JVb6vq767G7nN3YgpWSZ2zohvj6ihlXSrz94r0GUMBGuohEgyM1MxxUgDLNHM96ySA==
   dependencies:
-    "@next/eslint-plugin-next" "16.4.6"
+    "@next/eslint-plugin-next" "16.5.3"
     eslint-import-resolver-node "^0.3.6"
     eslint-import-resolver-typescript "^3.5.2"
     eslint-plugin-import "^2.32.0"
@@ -2424,9 +2509,9 @@ eslint-visitor-keys@^5.0.0:
   resolved "https://registry.npmmirror.com/eslint-visitor-keys/-/eslint-visitor-keys-5.0.1.tgz#9e3c9489697824d2d4ce3a8ad12628f91e9f59be"
   integrity sha512-tD40eHxA35h0PEIZNeIjkHoDR4YjjJp34biM0mDvplBe//mB+IHCqHDGV7pxF+7MklTvighcCPPZC7ynWyjdTA==
 
-eslint@^9:
+eslint@^9.39.5:
   version "9.39.5"
-  resolved "https://registry.npmmirror.com/eslint/-/eslint-9.39.5.tgz#2a4e3c8b0f753196efae943c8ffaa8730fc6a3fa"
+  resolved "https://registry.npmjs.org/eslint/-/eslint-9.39.5.tgz#2a4e3c8b0f753196efae943c8ffaa8730fc6a3fa"
   integrity sha512-DgZS62aPLXKlnxILS/AYCoRvHaZeXceIzlXPkkGGzJWSow1aEk0lbTlxUSlyjC8jcaKxAdOnTDz+o1JFSBsyjw==
   dependencies:
     "@eslint-community/eslint-utils" "^4.8.0"
@@ -2749,13 +2834,6 @@ hermes-parser@^0.25.1:
   dependencies:
     hermes-estree "0.25.1"
 
-icu-minify@^4.15.1, icu-minify@^4.15.3:
-  version "4.15.3"
-  resolved "https://registry.npmmirror.com/icu-minify/-/icu-minify-4.15.3.tgz#65159878bcd4f114b3d04525fa63fcfe152473b7"
-  integrity sha512-sDQdvX7BG43XOCO+TyR7lGQYyvhltSWpQBXcKwipu7bRF/afr22S5pzjtcwPsSxFQl34tQzy1jEp8DcqPc4Qhg==
-  dependencies:
-    "@formatjs/icu-messageformat-parser" "^3.4.0"
-
 ignore@^5.2.0:
   version "5.3.2"
   resolved "https://registry.npmmirror.com/ignore/-/ignore-5.3.2.tgz#3cd40e729f3643fd87cb04e50bf0eb722bc596f5"
@@ -3031,9 +3109,9 @@ jiti@^2.7.0:
   integrity sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ==
 
 js-yaml@^4.3.2:
-  version "4.3.2"
-  resolved "https://registry.npmmirror.com/js-yaml/-/js-yaml-4.3.2.tgz#8e44fb14a2643c59726bb15787b5f1512cb3d3fb"
-  integrity sha512-SFNOvSJ+Dgf/9An904Yx+CgSlIPCkIpao4qo51lpee25TIRejdH3rhR4EZMGoNx3/TP3O+wzWuiTFl4sqbltzA==
+  version "4.3.3"
+  resolved "https://registry.npmjs.org/js-yaml/-/js-yaml-4.3.3.tgz#05026444ba28c5fcb391f1cc6a318784b9f26687"
+  integrity sha512-Ba8qCsNXxvfnGJyExbqwstn5IFwq8XC2HkzWmJasttDy0B+wDPhZ6CfwcSpSUcgjChic8VBPQG0yumFhofT0rQ==
   dependencies:
     argparse "^2.0.1"
 
@@ -3239,11 +3317,11 @@ micromatch@^4.0.4:
     picomatch "^2.3.1"
 
 minimatch@^11.0.1:
-  version "11.0.9"
-  resolved "https://registry.npmmirror.com/minimatch/-/minimatch-11.0.9.tgz#00d0088671fa0d872ba1e2578f5abf3be0fe878e"
-  integrity sha512-KCFkfyjqerNlSstjlhIGNXIKZGA/6O4V4RlhZ+Dsr621SPPw0mzlypE9D9ZOoPiVefHID+j7/XuMMlqfD/F60Q==
+  version "11.0.19"
+  resolved "https://registry.npmjs.org/minimatch/-/minimatch-11.0.19.tgz#6b3ea411288e14e0485f7eed50ac8356f0b1cc40"
+  integrity sha512-k74Kq8GIMPEh/ygepGxIYNv/AMT1lf98ckFRB9HnSAkGdEjyXih2Y+kb/jGLU8myZtadZa2ldDunKROH4rEn6Q==
   dependencies:
-    "@isaacs/nonrecursive-glob-match" "^1.1.0"
+    "@isaacs/nonrecursive-glob-match" "^1.1.8"
     brace-expansion "^5.0.12"
 
 minimatch@^3.1.2, minimatch@^3.1.5:
@@ -3285,55 +3363,48 @@ negotiator@^1.0.0:
   dependencies:
     content-type "^2.1.0"
 
-next-intl-swc-plugin-extractor@4.15.1:
-  version "4.15.1"
-  resolved "https://registry.npmmirror.com/next-intl-swc-plugin-extractor/-/next-intl-swc-plugin-extractor-4.15.1.tgz#27d0bf64b687296675cf344431b4e838c41d26b1"
-  integrity sha512-n+CrfyQ3obIpZoaHtlHvtTLg6EuFcmSC3c71Yv0Kh4/5zenBJ8WeYP/xAnsiwQjZcaK9zie0SHwWeIG+5OJaBw==
-
-next-intl@^4.16.2:
-  version "4.16.2"
-  resolved "https://registry.npmmirror.com/next-intl/-/next-intl-4.16.2.tgz#a8be3c0777e50dc3d7590723078485e1352b3b82"
-  integrity sha512-UEvQdkU9TV/hIbJy9DPnZ66g7nhyQhRtO3om99KuB66e0X1i3ijEwLo2w1eR4bLmQLL29Coa28ZSJbpN+NlHZA==
+next-intl@^4.17.4:
+  version "4.17.4"
+  resolved "https://registry.npmjs.org/next-intl/-/next-intl-4.17.4.tgz#22c19fbba0d5f44d2ac4ac1e06217a6eab6e7369"
+  integrity sha512-JgC3W+ll4/zdQoHY/J9V1AE2Wkj4wc9vFxJPKzG0I4ZP8UG1bUfu9/ghLYrIpGJU5jptNIvbtCRv9YAVZY/4kQ==
   dependencies:
-    "@eloqnt/config" "~0.1.2"
-    "@eloqnt/extractor" "~0.1.0"
-    "@eloqnt/format-json" "~0.1.1"
-    "@eloqnt/format-po" "~0.1.2"
+    "@eloqnt/extractor" "~0.1.2"
+    "@eloqnt/icu-minify" "^4.16.1"
     "@eloqnt/messages" "~0.1.0"
-    "@formatjs/intl-localematcher" "^0.8.1"
+    "@eloqnt/swc-plugin-extractor" "4.15.3"
+    "@formatjs/intl-localematcher" "^0.10.1"
     "@parcel/watcher" "^2.6.0"
     "@swc/core" "~1.16.0"
-    icu-minify "^4.15.3"
     negotiator "^1.0.0"
-    next-intl-swc-plugin-extractor "4.15.1"
-    use-intl "^4.15.1"
+    use-intl "^4.16.2"
 
 next-themes@^0.4.6:
   version "0.4.6"
   resolved "https://registry.npmmirror.com/next-themes/-/next-themes-0.4.6.tgz#8d7e92d03b8fea6582892a50a928c9b23502e8b6"
   integrity sha512-pZvgD5L0IEvX5/9GWyHMf3m8BKiVQwsCMHfoFosXtXBMnaS0ZnIJ9ST4b4NqLVKDEm8QBxoNNGNaBv2JNF6XNA==
 
-next@16.4.6:
-  version "16.4.6"
-  resolved "https://registry.npmmirror.com/next/-/next-16.4.6.tgz#ce48f58e195a8eb224e58a2d136451f17c19d5cf"
-  integrity sha512-QZJiYhaZLJMo2KpkQGQIwvmd79WVsAWeYIU554a8d7zArS3si/IRy3lBNV/rtYhE70oLwdLYhPAXLPx8HwcwtA==
+next@16.5.3:
+  version "16.5.3"
+  resolved "https://registry.npmjs.org/next/-/next-16.5.3.tgz#44a082c53dfeb6479d4404460e4685c570d45c64"
+  integrity sha512-B70cRnJcU6bYtTNOp3dA2kQypTQ1hLvqUvKqK/nsuRDXOj6dMpsC3KLk2AFCE3ZAM22/9ZRRbnOkuonQN4k1tA==
   dependencies:
-    "@next/env" "16.4.6"
-    "@swc/helpers" "0.5.23"
+    "@next/env" "16.5.3"
+    "@next/safe-image-optimization" "0.0.5"
+    "@swc/helpers" "0.5.24"
     baseline-browser-mapping "^2.9.19"
     caniuse-lite "^1.0.30001579"
     postcss "8.5.23"
     styled-jsx "5.1.6"
   optionalDependencies:
-    "@next/swc-darwin-arm64" "16.4.6"
-    "@next/swc-darwin-x64" "16.4.6"
-    "@next/swc-linux-arm64-gnu" "16.4.6"
-    "@next/swc-linux-arm64-musl" "16.4.6"
-    "@next/swc-linux-x64-gnu" "16.4.6"
-    "@next/swc-linux-x64-musl" "16.4.6"
-    "@next/swc-win32-arm64-msvc" "16.4.6"
-    "@next/swc-win32-x64-msvc" "16.4.6"
-    sharp "^0.35.5"
+    "@next/swc-darwin-arm64" "16.5.3"
+    "@next/swc-darwin-x64" "16.5.3"
+    "@next/swc-linux-arm64-gnu" "16.5.3"
+    "@next/swc-linux-arm64-musl" "16.5.3"
+    "@next/swc-linux-x64-gnu" "16.5.3"
+    "@next/swc-linux-x64-musl" "16.5.3"
+    "@next/swc-win32-arm64-msvc" "16.5.3"
+    "@next/swc-win32-x64-msvc" "16.5.3"
+    sharp "^0.35.6"
 
 node-addon-api@^7.0.0:
   version "7.1.1"
@@ -3513,7 +3584,7 @@ postcss@8.5.23:
     picocolors "^1.1.1"
     source-map-js "^1.2.1"
 
-postcss@^8.5.25, postcss@^8.5.33:
+postcss@^8.5.25:
   version "8.5.33"
   resolved "https://registry.npmmirror.com/postcss/-/postcss-8.5.33.tgz#088a2fee1bdee7ea1ffaf8abb4288513e7097ab0"
   integrity sha512-RVHEU9/Pp1Fnjr/MpAJsZoADukCKhfIi15OunEYiGktIkYLkPVvC1sioWolGDS7XByMTx9m/IGbro0Js13zhnQ==
@@ -3521,6 +3592,15 @@ postcss@^8.5.25, postcss@^8.5.33:
     nanoid "^3.3.20"
     picocolors "^1.1.1"
     source-map-js "^1.2.2"
+
+postcss@^8.5.35:
+  version "8.5.35"
+  resolved "https://registry.npmjs.org/postcss/-/postcss-8.5.35.tgz#ca6d3988e25df51374f02e983615dcf48f3f3e4c"
+  integrity sha512-BcO2AITrmcLMT9E6ePMePF2b8zIO3bDQrwcojnCZFncJ0V5cdITS09TOST7mj1wm/lCCMPmwkYUX3kY5zdLifA==
+  dependencies:
+    nanoid "^3.3.20"
+    picocolors "^1.1.1"
+    source-map-js "^1.3.0"
 
 prelude-ls@^1.2.1:
   version "1.2.1"
@@ -3673,9 +3753,9 @@ semver@^6.3.1:
   resolved "https://registry.npmmirror.com/semver/-/semver-6.3.2.tgz#f50413fbe5a686c6379385b2e8789b61c124a3c7"
   integrity sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==
 
-semver@^7.7.1, semver@^7.7.3, semver@^7.8.5:
+semver@^7.7.1, semver@^7.7.3, semver@^7.8.6:
   version "7.8.6"
-  resolved "https://registry.npmmirror.com/semver/-/semver-7.8.6.tgz#67c0cda133a3ceb6f70b803e67625bf969000424"
+  resolved "https://registry.npmjs.org/semver/-/semver-7.8.6.tgz#67c0cda133a3ceb6f70b803e67625bf969000424"
   integrity sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==
 
 set-function-length@^1.2.2:
@@ -3709,40 +3789,40 @@ set-proto@^1.0.0:
     es-errors "^1.3.0"
     es-object-atoms "^1.0.0"
 
-sharp@^0.35.5:
-  version "0.35.5"
-  resolved "https://registry.npmmirror.com/sharp/-/sharp-0.35.5.tgz#43fb539872ec5f53cc7162eb850dbf6514692fbf"
-  integrity sha512-Ywn4OnzGukp7CDMrp08RQ50YKmuwG47brZgIVPTvBaaAfQlRlygrRqSrxdCiL9M+LlzLBiJ68IR1QqvzHyjC7g==
+sharp@^0.35.6:
+  version "0.35.6"
+  resolved "https://registry.npmjs.org/sharp/-/sharp-0.35.6.tgz#0080571eb0629b57928b41bc7c15b16c26694d0e"
+  integrity sha512-6MTx2/BiKtKIqmYG49Rovjaw9pSk/CM8w4Dy6gMCPFKw+ZpK/icwIJQnEGlkIzCR+HS4arUBzxNM6sE9CgNyeA==
   dependencies:
     "@img/colour" "^1.1.0"
     detect-libc "^2.1.2"
-    semver "^7.8.5"
+    semver "^7.8.6"
   optionalDependencies:
-    "@img/sharp-darwin-arm64" "0.35.5"
-    "@img/sharp-darwin-x64" "0.35.5"
-    "@img/sharp-freebsd-wasm32" "0.35.5"
-    "@img/sharp-libvips-darwin-arm64" "1.3.4"
-    "@img/sharp-libvips-darwin-x64" "1.3.4"
-    "@img/sharp-libvips-linux-arm" "1.3.4"
-    "@img/sharp-libvips-linux-arm64" "1.3.4"
-    "@img/sharp-libvips-linux-ppc64" "1.3.4"
-    "@img/sharp-libvips-linux-riscv64" "1.3.4"
-    "@img/sharp-libvips-linux-s390x" "1.3.4"
-    "@img/sharp-libvips-linux-x64" "1.3.4"
-    "@img/sharp-libvips-linuxmusl-arm64" "1.3.4"
-    "@img/sharp-libvips-linuxmusl-x64" "1.3.4"
-    "@img/sharp-linux-arm" "0.35.5"
-    "@img/sharp-linux-arm64" "0.35.5"
-    "@img/sharp-linux-ppc64" "0.35.5"
-    "@img/sharp-linux-riscv64" "0.35.5"
-    "@img/sharp-linux-s390x" "0.35.5"
-    "@img/sharp-linux-x64" "0.35.5"
-    "@img/sharp-linuxmusl-arm64" "0.35.5"
-    "@img/sharp-linuxmusl-x64" "0.35.5"
-    "@img/sharp-webcontainers-wasm32" "0.35.5"
-    "@img/sharp-win32-arm64" "0.35.5"
-    "@img/sharp-win32-ia32" "0.35.5"
-    "@img/sharp-win32-x64" "0.35.5"
+    "@img/sharp-darwin-arm64" "0.35.6"
+    "@img/sharp-darwin-x64" "0.35.6"
+    "@img/sharp-freebsd-wasm32" "0.35.6"
+    "@img/sharp-libvips-darwin-arm64" "1.3.5"
+    "@img/sharp-libvips-darwin-x64" "1.3.5"
+    "@img/sharp-libvips-linux-arm" "1.3.5"
+    "@img/sharp-libvips-linux-arm64" "1.3.5"
+    "@img/sharp-libvips-linux-ppc64" "1.3.5"
+    "@img/sharp-libvips-linux-riscv64" "1.3.5"
+    "@img/sharp-libvips-linux-s390x" "1.3.5"
+    "@img/sharp-libvips-linux-x64" "1.3.5"
+    "@img/sharp-libvips-linuxmusl-arm64" "1.3.5"
+    "@img/sharp-libvips-linuxmusl-x64" "1.3.5"
+    "@img/sharp-linux-arm" "0.35.6"
+    "@img/sharp-linux-arm64" "0.35.6"
+    "@img/sharp-linux-ppc64" "0.35.6"
+    "@img/sharp-linux-riscv64" "0.35.6"
+    "@img/sharp-linux-s390x" "0.35.6"
+    "@img/sharp-linux-x64" "0.35.6"
+    "@img/sharp-linuxmusl-arm64" "0.35.6"
+    "@img/sharp-linuxmusl-x64" "0.35.6"
+    "@img/sharp-webcontainers-wasm32" "0.35.6"
+    "@img/sharp-win32-arm64" "0.35.6"
+    "@img/sharp-win32-ia32" "0.35.6"
+    "@img/sharp-win32-x64" "0.35.6"
 
 shebang-command@^2.0.0:
   version "2.0.0"
@@ -3800,6 +3880,11 @@ source-map-js@^1.2.1, source-map-js@^1.2.2:
   version "1.2.4"
   resolved "https://registry.npmmirror.com/source-map-js/-/source-map-js-1.2.4.tgz#b9303bf27115446da5e6ca3a4a2ee3e9f7b69633"
   integrity sha512-J7ZjMvHd9O1fcT/5V09QWaaSl2BbWx3F6O08spde82Namf9UB0GxRVIPiNbVsdKkoizHiSpTodo3vp2bAy91MA==
+
+source-map-js@^1.3.0:
+  version "1.3.0"
+  resolved "https://registry.npmjs.org/source-map-js/-/source-map-js-1.3.0.tgz#4456112bd033ae3ed9feaa584bec4f08a409b727"
+  integrity sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==
 
 stable-hash@^0.0.5:
   version "0.0.5"
@@ -3922,7 +4007,7 @@ supports-preserve-symlinks-flag@^1.0.0:
   resolved "https://registry.npmmirror.com/supports-preserve-symlinks-flag/-/supports-preserve-symlinks-flag-1.0.0.tgz#6eda4bd344a3c94aea376d4cc31bc77311039e09"
   integrity sha512-ot0WnXS9fgdkgIcePe6RHNk1WA8+muPa6cSjeR3V8K27q9BB1rTE3R1p7Hv0z1ZyAc8s6Vvv8DIyWf681MAt0w==
 
-tailwindcss@4.3.5, tailwindcss@^4:
+tailwindcss@4.3.5, tailwindcss@^4.3.5:
   version "4.3.5"
   resolved "https://registry.npmmirror.com/tailwindcss/-/tailwindcss-4.3.5.tgz#91ac1f2486f3dff8747aebd0a687abd5955035b8"
   integrity sha512-FcQk9BuffmEHJP2G0XmB2SplU1aLTI7j07Kunk+U74Ny+XiWOtzXz9aujFZ/avntw1e2cOv/3PkgzflQ7gX2vQ==
@@ -3932,7 +4017,7 @@ tapable@^2.3.3:
   resolved "https://registry.npmmirror.com/tapable/-/tapable-2.3.4.tgz#c05c277006ccba52e04e1bbddff2e189ee48fca8"
   integrity sha512-NHFiWnAbMJxNNpBwiO7jJVGDuqMxT9/oV8v57RR+fgBQShkJil5inGD8/xWy0hjLyHQyX1tu27QANhlz3KBqCg==
 
-throttle-debounce@^5.0.0, throttle-debounce@^5.0.2:
+throttle-debounce@^5.0.0:
   version "5.0.2"
   resolved "https://registry.npmmirror.com/throttle-debounce/-/throttle-debounce-5.0.2.tgz#ec5549d84e053f043c9fd0f2a6dd892ff84456b1"
   integrity sha512-B71/4oyj61iNH0KeCamLuE2rmKuTO5byTOSVwECM5FA7TiAiAW+UqTKZ9ERueC4qvgSttUhdmq1mXC3kJqGX7A==
@@ -3967,7 +4052,7 @@ tsconfig-paths@^3.15.0:
     minimist "^1.2.6"
     strip-bom "^3.0.0"
 
-tslib@^2.4.0, tslib@^2.8.0, tslib@^2.8.1:
+tslib@^2.4.0, tslib@^2.8.1:
   version "2.9.1"
   resolved "https://registry.npmmirror.com/tslib/-/tslib-2.9.1.tgz#8986213ba2f17f38ba39a7c43d0e565a9134ff5f"
   integrity sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==
@@ -4097,14 +4182,14 @@ uri-js@^4.2.2:
   dependencies:
     punycode "^2.1.0"
 
-use-intl@^4.15.1:
-  version "4.15.1"
-  resolved "https://registry.npmmirror.com/use-intl/-/use-intl-4.15.1.tgz#063dec89f33535eefc09533f1674c2f316678a2e"
-  integrity sha512-WJwcDTRzrg4JaEu3Jl1oEEXu5fLkWh+R8jZAhEYrTWMYqGYExKAi51MwtSBZZpYa7HzqluJPx2jmEap21kQlUQ==
+use-intl@^4.16.2:
+  version "4.16.2"
+  resolved "https://registry.npmjs.org/use-intl/-/use-intl-4.16.2.tgz#9c367f30ee842d714c4020047a4b910463e2bcf9"
+  integrity sha512-PJ+qmpBkQvmDTzRVtZucwURQmezIAAkECKlU/2T14iKMFb5biPE91lRh1ArerM1WWubyyu42cFjA5AuUdWYWJQ==
   dependencies:
+    "@eloqnt/icu-minify" "^4.16.1"
     "@formatjs/fast-memoize" "^3.1.0"
     "@schummar/icu-type-parser" "1.21.5"
-    icu-minify "^4.15.1"
     intl-messageformat "^11.1.0 || ^12.0.0"
 
 which-boxed-primitive@^1.1.0, which-boxed-primitive@^1.1.1:
