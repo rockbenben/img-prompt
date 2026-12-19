@@ -15,6 +15,7 @@ import { LEGACY_LIBRARY_ID, useLocalTagLibrary } from "@/app/hooks/useLocalTagLi
 import { useLocalStorage } from "@/app/hooks/useLocalStorage";
 import { useObjectTags } from "@/app/hooks/useObjectTags";
 import { normalizeString } from "@/app/utils/normalizeString";
+import { searchTags } from "@/app/utils/tagSearch";
 
 import { useLocale, useTranslations } from "next-intl";
 
@@ -241,49 +242,22 @@ const HomeClient: FC<HomeClientProps> = ({ objects: builtInObjects, attributes: 
     return Array.from(tags.values());
   }, [activeAttribute, activeObject, builtInObjectIndex, customTags, objectTags]);
 
+  // 全库尚未就绪时，已加载的当前分类也可搜。保持它排在首屏和自定义词条之后。
+  const searchEntries = useMemo(() => {
+    if (!isSearching) return [];
+    if (fullTagsStatus === "ready" && scanEntries) return scanEntries;
+    const current = objectTags.map((tag) => ({
+      tag,
+      dn: normalizeString(tag.displayName),
+      ln: normalizeString(tag.langName),
+    }));
+    return scanEntries ? scanEntries.concat(current) : current;
+  }, [isSearching, fullTagsStatus, scanEntries, objectTags]);
+
   const searchResults = useMemo(() => {
     const q = normalizeString(trimmedQuery);
-    if (!q) return [];
-    const pool = scanEntries ?? [];
-    const scored: { tag: TagItem; rank: number; len: number; norm: string }[] = [];
-    const seen = new Set<string>();
-
-    const pushCandidate = (tag: TagItem, dn: string, ln: string) => {
-      if (seen.has(tag.displayName)) return;
-      let rank = -1;
-      let matchedNorm = dn;
-      if (ln === q || dn === q) {
-        rank = 0;
-        matchedNorm = ln === q ? ln : dn;
-      } else if (ln.startsWith(q)) {
-        rank = 1;
-        matchedNorm = ln;
-      } else if (dn.startsWith(q)) {
-        rank = 2;
-        matchedNorm = dn;
-      } else if (ln.includes(q)) {
-        rank = 3;
-        matchedNorm = ln;
-      } else if (dn.includes(q)) {
-        rank = 4;
-        matchedNorm = dn;
-      }
-      if (rank < 0) return;
-      seen.add(tag.displayName);
-      scored.push({ tag, rank, len: matchedNorm.length, norm: matchedNorm });
-    };
-
-    for (const entry of pool) pushCandidate(entry.tag, entry.dn, entry.ln);
-    for (const tag of objectTags) pushCandidate(tag, normalizeString(tag.displayName), normalizeString(tag.langName));
-
-    scored.sort((a, b) => {
-      if (a.rank !== b.rank) return a.rank - b.rank;
-      if (a.len !== b.len) return a.len - b.len;
-      return a.norm.localeCompare(b.norm);
-    });
-
-    return scored.slice(0, 120).map((s) => s.tag);
-  }, [trimmedQuery, scanEntries, objectTags]);
+    return q ? searchTags(searchEntries, q) : [];
+  }, [trimmedQuery, searchEntries]);
 
   const displayedTags = isSearching ? searchResults : filteredTags;
 

@@ -1,8 +1,9 @@
-import { useState, useEffect, useMemo, useRef, useCallback, createElement, type Dispatch, type SetStateAction } from "react";
+import { useState, useEffect, useMemo, useRef, useCallback, useDeferredValue, createElement, type Dispatch, type SetStateAction } from "react";
 import { App, Button } from "antd";
 import { useLocale, useTranslations } from "next-intl";
 import { TagItem } from "../types";
 import { normalizeString } from "@/app/utils/normalizeString";
+import { suggestTags } from "@/app/utils/tagSearch";
 import { translateText } from "@/app/utils/translateAPI";
 import { colorArray } from "@/app/data/constants";
 import { type UseFullTagsDataResult } from "@/app/hooks/useFullTagsData";
@@ -107,7 +108,6 @@ export function usePromptLogic({ selectedTags, setSelectedTags, fullTags, custom
   // separate flags — sharing one made effect cleanup able to stomp the manual flow.
   const [isAutoTranslating, setIsAutoTranslating] = useState(false);
   const [isManualTranslating, setIsManualTranslating] = useState(false);
-  const [suggestions, setSuggestions] = useState<{ query: string; tags: TagItem[]; exact: TagItem | null } | null>(null);
   const [inputText, setInputText] = useState("");
   // Keyed by locale so a stale translation isn't reused after a locale switch
   const lastTranslatedSource = useRef("");
@@ -147,11 +147,16 @@ export function usePromptLogic({ selectedTags, setSelectedTags, fullTags, custom
     if (selectedTags.length > 0) ensureLoaded();
   }, [selectedTags.length, ensureLoaded]);
 
-  // 提示词变动后立即隐藏旧译文和旧推荐，避免防抖期间选中上一段的结果。
+  // 提示词变动后立即隐藏旧译文和旧推荐，避免选中上一段的结果。
   const translationSource = normalizeForTranslation(displayedText);
   const displayTranslation = locale === "en" ? displayedText : translation?.source === `${locale}:${translationSource}` ? translation.text : "";
   const suggestionQuery = normalizeString(displayedText.split(", ").at(-1)?.trim() ?? "");
-  const currentSuggestions = suggestions?.query === suggestionQuery ? suggestions : null;
+  // 优先更新输入框。连续输入时允许 React 跳过中间查询。
+  const deferredQuery = useDeferredValue(suggestionQuery);
+  const currentSuggestions = useMemo(() => {
+    if (!scanEntries || !suggestionQuery || deferredQuery !== suggestionQuery) return null;
+    return suggestTags(scanEntries, deferredQuery);
+  }, [scanEntries, suggestionQuery, deferredQuery]);
 
   // Translation: debounced 1500ms, depends on displayedText + locale
   useEffect(() => {
@@ -191,56 +196,6 @@ export function usePromptLogic({ selectedTags, setSelectedTags, fullTags, custom
       setIsAutoTranslating(false);
     };
   }, [displayedText, locale, autoTranslate]);
-
-  useEffect(() => {
-    if (!suggestionQuery || !scanEntries) return;
-    const timer = setTimeout(() => {
-      const lastTagName = suggestionQuery;
-
-      // 全量扫描（~5000 条 × 防抖 150ms；归一化已预计算，纯 includes 扫描毫秒级，
-      // 实测前台输入到推荐出现 ~177ms 里防抖占大头）。曾用首两字符分桶加速，
-      // 但包含式命中只要不与查询词同前缀就整体漏掉（"seductive_smile" 搜
-      // "smile" 不中、"迷人的微笑" 搜 "微笑" 不中），召回比速度重要。
-      const computeMatches = (key: "dn" | "ln") => {
-        let exact: TagItem | null = null;
-        const matches: { tag: TagItem; norm: string }[] = [];
-        for (const entry of scanEntries) {
-          const norm = entry[key];
-          if (norm === lastTagName) {
-            exact = entry.tag;
-          } else if (norm.includes(lastTagName)) {
-            matches.push({ tag: entry.tag, norm });
-          }
-        }
-        matches.sort((a, b) => {
-          const aS = a.norm.startsWith(lastTagName);
-          const bS = b.norm.startsWith(lastTagName);
-          if (aS !== bS) return aS ? -1 : 1;
-          // 短词条相关性更高；几百字的成品范例模板自然沉底
-          if (a.norm.length !== b.norm.length) return a.norm.length - b.norm.length;
-          return a.norm.localeCompare(b.norm);
-        });
-        return { exact, matches: matches.map((m) => m.tag) };
-      };
-
-      // 双字段都搜再合并：langName（母语，主路径）命中排前，displayName 命中补后。
-      // 旧的两段式「displayName 有结果就跳过 langName」会让中文查询撞到
-      // 成品范例 displayName 里的噪音命中后，把真正的母语词条整组跳过。
-      const dn = computeMatches("dn");
-      const ln = computeMatches("ln");
-      const exact = dn.exact ?? ln.exact;
-      const seen = new Set<string>();
-      const merged: TagItem[] = [];
-      for (const tag of [...ln.matches, ...dn.matches]) {
-        if (tag !== exact && !seen.has(tag.displayName)) {
-          seen.add(tag.displayName);
-          merged.push(tag);
-        }
-      }
-      setSuggestions({ query: suggestionQuery, tags: merged.slice(0, 10), exact });
-    }, 150);
-    return () => clearTimeout(timer);
-  }, [suggestionQuery, scanEntries]);
 
   // Handlers — draft text is the editing buffer
 
