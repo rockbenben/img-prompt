@@ -33,6 +33,7 @@
     "tagView-visual": "비주얼",
     "previewImage": "이미지 미리보기",
     "selectedEmpty": "태그를 선택하거나 위 입력란에 직접 입력하세요",
+    "writePrompt": "프롬프트 작성",
     "viewPrompt": "프롬프트 보기"
   },
   "ResultSection": {

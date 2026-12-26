@@ -1,7 +1,12 @@
 "use client";
 import { useState, useMemo, useCallback, useEffect, useId, useRef, FC } from "react";
 import { Flex, Segmented, Spin, Button, Input } from "antd";
-import { SearchOutlined, AppstoreOutlined, UnorderedListOutlined } from "@ant-design/icons";
+import {
+  SearchOutlined, AppstoreOutlined, UnorderedListOutlined, UserOutlined, EnvironmentOutlined,
+  InboxOutlined, ThunderboltOutlined, SmileOutlined, SkinOutlined, CrownOutlined, CameraOutlined,
+  BulbOutlined, BgColorsOutlined, BuildOutlined, BlockOutlined, PictureOutlined, HighlightOutlined,
+  SlidersOutlined, BookOutlined, FolderOutlined,
+} from "@ant-design/icons";
 
 import bundledCustomTags from "@/app/data/prompt-custom.json";
 
@@ -35,6 +40,12 @@ const resolveCategoryParam = (param: string | null, list: string[]): string | nu
   if (/^\d+$/.test(param)) return list[Number(param)] ?? null;
   return list.includes(param) ? param : null;
 };
+
+const iconsByBuiltInSubjectIndex = [
+  UserOutlined, EnvironmentOutlined, InboxOutlined, ThunderboltOutlined, SmileOutlined, SkinOutlined,
+  CrownOutlined, CameraOutlined, BulbOutlined, BgColorsOutlined, BuildOutlined, BlockOutlined,
+  PictureOutlined, HighlightOutlined, SlidersOutlined, BookOutlined,
+];
 
 const customAttribute = (tag: TagItem) => `${tag.object} / ${tag.attribute}`;
 
@@ -271,11 +282,13 @@ const HomeClient: FC<HomeClientProps> = ({ objects: builtInObjects, attributes: 
         </div>
         <div className="pp-rail-list" role="radiogroup" aria-label={t("section1")}>
           {objects.map((obj) => {
+            const Icon = iconsByBuiltInSubjectIndex[builtInObjects.indexOf(obj)] ?? FolderOutlined;
             const active = !isSearching && obj === activeObject;
             const count = selectedCountByObject.get(obj) ?? 0;
             return (
               <label key={obj} className={`pp-rail-item${active ? " is-active" : ""}`}>
                 <input type="radio" name={categoryGroupId} checked={active} className="sr-only" onChange={() => handleObjectClick(obj)} />
+                <Icon aria-hidden="true" />
                 <span className="pp-rail-name">{obj}</span>
                 {count > 0 && <span className="pp-rail-badge">{count}</span>}
               </label>
@@ -287,11 +300,6 @@ const HomeClient: FC<HomeClientProps> = ({ objects: builtInObjects, attributes: 
       {/* 中间选词工作区 */}
       <section className="pp-explorer" aria-label={t("section3")}>
         <div className="pp-explorer-controls" ref={explorerControlsRef}>
-          {/* 平板/手机端主体分类 */}
-          <div className="pp-rail-inline">
-            <CategoryRadio className="pp-cats" label={t("section1")} items={objects} value={isSearching ? "" : activeObject} counts={selectedCountByObject} onChange={handleObjectClick} />
-          </div>
-
           <div className="pp-explorer-bar">
             <Input
               allowClear
@@ -318,6 +326,10 @@ const HomeClient: FC<HomeClientProps> = ({ objects: builtInObjects, attributes: 
                 { value: "compact", icon: <UnorderedListOutlined />, label: <span className="max-[480px]:sr-only">{t("tagView-compact")}</span> },
               ]}
             />
+          </div>
+
+          <div className="pp-rail-inline">
+            <CategoryRadio className="pp-cats" label={t("section1")} items={objects} value={isSearching ? "" : activeObject} counts={selectedCountByObject} onChange={handleObjectClick} />
           </div>
 
           {isSearching ? (

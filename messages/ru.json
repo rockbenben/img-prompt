@@ -33,6 +33,7 @@
     "tagView-visual": "Карточки",
     "previewImage": "Просмотр изображения",
     "selectedEmpty": "Выберите теги или введите текст промпта выше",
+    "writePrompt": "Написать промпт",
     "viewPrompt": "К промпту"
   },
   "ResultSection": {

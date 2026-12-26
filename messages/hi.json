@@ -33,6 +33,7 @@
     "tagView-visual": "विज़ुअल",
     "previewImage": "छवि पूर्वावलोकन",
     "selectedEmpty": "प्रॉम्प्ट बनाने के लिए टैग चुनें या ऊपर सीधे लिखें",
+    "writePrompt": "प्रॉम्प्ट लिखें",
     "viewPrompt": "प्रॉम्प्ट देखें"
   },
   "ResultSection": {

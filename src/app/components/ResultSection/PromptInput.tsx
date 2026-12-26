@@ -1,6 +1,6 @@
 import { FC, ReactNode } from "react";
 import { Input, Button, Tooltip } from "antd";
-import { CopyOutlined } from "@ant-design/icons";
+import { CopyOutlined, DeleteOutlined } from "@ant-design/icons";
 
 interface TemplateAction {
   key: string;
@@ -79,6 +79,15 @@ export const PromptInput: FC<PromptInputProps> = ({
         aria-label={t("prompt")}
       />
 
+      <div className="pp-cta-row">
+        <Button type="primary" className="pp-cta-copy" onClick={onCopy} icon={<CopyOutlined />}>
+          {t("button-copy")}
+        </Button>
+        <Button className="pp-ghost" icon={<DeleteOutlined />} disabled={!value.trim()} onClick={onClear}>
+          {t("button-clear")}
+        </Button>
+      </div>
+
       {suggestionsSlot}
 
       <div className="pp-presets">
@@ -87,15 +96,6 @@ export const PromptInput: FC<PromptInputProps> = ({
           {templateActions.map((action) => actionButton(action))}
           {negativeAction && actionButton(negativeAction, { ghost: true, extraIcon: <CopyOutlined /> })}
         </div>
-      </div>
-
-      <div className="pp-cta-row">
-        <Button type="primary" className="pp-cta-copy" onClick={onCopy} icon={<CopyOutlined />}>
-          {t("button-copy")}
-        </Button>
-        <Button className="pp-ghost" disabled={!value.trim()} onClick={onClear}>
-          {t("button-clear")}
-        </Button>
       </div>
     </>
   );

@@ -33,6 +33,7 @@
     "tagView-visual": "Görsel",
     "previewImage": "Görseli önizle",
     "selectedEmpty": "İstem oluşturmak için etiket seçin veya yukarıya yazın",
+    "writePrompt": "Prompt yaz",
     "viewPrompt": "İstemi gör"
   },
   "ResultSection": {

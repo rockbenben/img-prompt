@@ -33,6 +33,7 @@
     "tagView-visual": "カード",
     "previewImage": "画像を拡大表示",
     "selectedEmpty": "タグをクリックして組み立てるか、上に直接入力してください",
+    "writePrompt": "プロンプトを入力",
     "viewPrompt": "プロンプトを見る"
   },
   "ResultSection": {

@@ -33,6 +33,7 @@
     "tagView-visual": "Visuel",
     "previewImage": "Aperçu de l’image",
     "selectedEmpty": "Sélectionnez des tags ou saisissez votre prompt ci-dessus",
+    "writePrompt": "Écrire un prompt",
     "viewPrompt": "Voir le prompt"
   },
   "ResultSection": {

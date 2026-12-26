@@ -1,6 +1,6 @@
 import { type Dispatch, type FC, type PropsWithChildren, type SetStateAction, useEffect, useRef, useState } from "react";
 import { Button, Checkbox, Collapse, Input, Space } from "antd";
-import { BgColorsOutlined, CopyOutlined } from "@ant-design/icons";
+import { BgColorsOutlined, BulbOutlined, CopyOutlined, DatabaseOutlined, FormOutlined, PictureOutlined, TranslationOutlined } from "@ant-design/icons";
 import { useLocale, useTranslations } from "next-intl";
 import { CONSTANT_BUTTONS, NEGATIVE_TEXT } from "@/app/data/constants";
 import { useCopyToClipboard } from "@/app/hooks/useCopyToClipboard";
@@ -65,6 +65,7 @@ const PromptResults: FC<PropsWithChildren<ResultSectionProps>> = (props) => {
   const templateActions = [
     ...CONSTANT_BUTTONS.map(({ text, tooltipKey, promptKey }) => ({
       key: promptKey,
+      icon: promptKey === "prompt-light" ? <BulbOutlined /> : <PictureOutlined />,
       label: t(promptKey),
       tooltip: t(tooltipKey),
       onClick: () => handleConstantText(text, "insertSuccess"),
@@ -105,11 +106,19 @@ const PromptResults: FC<PropsWithChildren<ResultSectionProps>> = (props) => {
     return () => observer.disconnect();
   }, []);
 
+  const openEditor = () => {
+    const panel = panelRef.current;
+    panel?.scrollIntoView({ block: "start" });
+    const target = hasPrompt ? panel : panel?.querySelector("textarea");
+    target?.focus({ preventScroll: true });
+  };
+
   const toolItems = [
     {
       key: "translate",
       label: (
         <span className="pp-tool-label">
+          <TranslationOutlined aria-hidden="true" />
           <span>{t("translateLabel")}</span>
           {autoTranslate && <span className="pp-tool-dot" aria-hidden="true" />}
         </span>
@@ -143,6 +152,7 @@ const PromptResults: FC<PropsWithChildren<ResultSectionProps>> = (props) => {
       key: "library",
       label: (
         <span className="pp-tool-label">
+          <DatabaseOutlined aria-hidden="true" />
           <span>{t("localLibraryLabel")}</span>
           {props.hasLibrary && <span className="pp-tool-dot" aria-hidden="true" />}
         </span>
@@ -156,7 +166,7 @@ const PromptResults: FC<PropsWithChildren<ResultSectionProps>> = (props) => {
       <aside ref={panelRef} className="pp-workbench-panel" id="pp-prompt" tabIndex={-1} aria-label={t("prompt")}>
         <div className="pp-mixer-head">
           <span className="pp-mixer-title">
-            <span className="pp-live-dot" aria-hidden="true" />
+            <FormOutlined aria-hidden="true" />
             {t("prompt")}
           </span>
           {/* dir=ltr：阿拉伯语页面里「数字 / 数字」会被 bidi 整体翻转 */}
@@ -190,31 +200,35 @@ const PromptResults: FC<PropsWithChildren<ResultSectionProps>> = (props) => {
 
         <div className="pp-panel-divider" />
 
-        <Collapse ghost size="small" className="pp-tools-collapse" defaultActiveKey={[]} items={toolItems} />
+        <Collapse ghost expandIconPlacement="end" size="small" className="pp-tools-collapse" defaultActiveKey={[]} items={toolItems} />
       </aside>
 
-      {hasPrompt && isBeforeEditor && (
+      {isBeforeEditor && (
         <div className="pp-mobile-dock" role="region" aria-label={t("prompt")}>
-          <div className="pp-mobile-dock-info">
-            <span className="pp-mobile-dock-count">
-              <span className="pp-mobile-dock-label">{tTool("currentSelection")} </span><b>{props.selectedTags.length}</b>
-            </span>
-            <span dir="ltr" className={`pp-count${isOverLimit ? " pp-count-over" : ""}`}>
-              <b>{resultText.length}</b>/{PROMPT_SOFT_LIMIT}
-            </span>
-          </div>
+          {hasPrompt && (
+            <div className="pp-mobile-dock-info">
+              <span className="pp-mobile-dock-count">
+                <span className="pp-mobile-dock-label">{tTool("currentSelection")} </span><b>{props.selectedTags.length}</b>
+              </span>
+              <span className="pp-dock-text" dir="ltr">{resultText}</span>
+              <span dir="ltr" className={`pp-count${isOverLimit ? " pp-count-over" : ""}`}>
+                <b>{resultText.length}</b>/{PROMPT_SOFT_LIMIT}
+              </span>
+            </div>
+          )}
           <div className="pp-mobile-dock-actions">
-            <Button
-              onClick={() => {
-                const el = panelRef.current;
-                el?.scrollIntoView({ block: "start" });
-                el?.focus({ preventScroll: true });
-              }}>
-              {tTool("viewPrompt")}
-            </Button>
-            <Button type="primary" icon={<CopyOutlined />} onClick={() => copyToClipboard(resultText, t("prompt"))}>
-              {t("button-copy")}
-            </Button>
+            {hasPrompt ? (
+              <>
+                <Button onClick={openEditor}>{tTool("viewPrompt")}</Button>
+                <Button type="primary" icon={<CopyOutlined />} onClick={() => copyToClipboard(resultText, t("prompt"))}>
+                  {t("button-copy")}
+                </Button>
+              </>
+            ) : (
+              <Button type="primary" icon={<FormOutlined />} onClick={openEditor}>
+                {tTool("writePrompt")}
+              </Button>
+            )}
           </div>
         </div>
       )}

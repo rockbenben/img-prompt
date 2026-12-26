@@ -33,6 +33,7 @@
     "tagView-visual": "بطاقات",
     "previewImage": "معاينة الصورة",
     "selectedEmpty": "اختر وسومًا لبناء الموجه أو اكتب مباشرة أعلاه",
+    "writePrompt": "كتابة موجه",
     "viewPrompt": "عرض الموجه"
   },
   "ResultSection": {

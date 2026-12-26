@@ -33,6 +33,7 @@
     "tagView-visual": "Visual",
     "previewImage": "Pratinjau gambar",
     "selectedEmpty": "Pilih tag untuk menyusun prompt, atau ketik di atas",
+    "writePrompt": "Tulis prompt",
     "viewPrompt": "Lihat prompt"
   },
   "ResultSection": {

@@ -1,4 +1,5 @@
 import React, { FC, useMemo } from "react";
+import { TagsOutlined } from "@ant-design/icons";
 import { useTranslations } from "next-intl";
 import { tagLabels } from "@/app/utils/tagLabels";
 import { TagItem } from "./types";
@@ -27,7 +28,10 @@ const SelectedTagsSection: FC<SelectedTagsSectionProps> = ({ selectedTags = [], 
   return (
     <section className="pp-sel-embed" aria-label={t("currentSelection")}>
       <div className="pp-sel-head">
-        <span className="pp-sel-title">{t("currentSelection")}</span>
+        <span className="pp-sel-title">
+          <TagsOutlined aria-hidden="true" />
+          {t("currentSelection")}
+        </span>
         <span className="pp-sel-count">{selectedTags.length}</span>
       </div>
       {groups.length === 0 ? (

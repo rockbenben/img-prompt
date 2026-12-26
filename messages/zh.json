@@ -32,7 +32,8 @@
     "tagView-compact": "标签",
     "tagView-visual": "图卡",
     "previewImage": "查看大图",
-    "selectedEmpty": "点击左侧标签组合，或直接在上方输入",
+    "selectedEmpty": "点选标签组合，或直接在上方输入",
+    "writePrompt": "编写提示词",
     "viewPrompt": "查看提示词"
   },
   "ResultSection": {

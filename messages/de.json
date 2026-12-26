@@ -33,6 +33,7 @@
     "tagView-visual": "Karten",
     "previewImage": "Bildvorschau",
     "selectedEmpty": "Tags auswählen oder direkt oben eingeben",
+    "writePrompt": "Prompt schreiben",
     "viewPrompt": "Prompt ansehen"
   },
   "ResultSection": {

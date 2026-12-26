@@ -3,9 +3,7 @@ import { theme } from "antd";
 
 export const ANTD_CSS_VAR_KEY = "imgprompt-antd";
 
-// Studio Calm：克制分层表面 + 1px 细腻描边 + 单一钴蓝主色。antd 只作交互底座，
-// 颜色/圆角/描边走 token；细节层在 globals.css 的 --pp-* 变量。
-const INK = "#111827";
+const INK = "#1e1d30";
 const PAPER_INK = "#eef1f6";
 
 /** @type {import("antd").ThemeConfig["token"]} */
@@ -26,18 +24,18 @@ const lightTheme = {
   algorithm: [theme.defaultAlgorithm],
   token: {
     ...sharedToken,
-    colorPrimary: "#2563eb",
-    colorInfo: "#2563eb",
+    colorPrimary: "#6945da",
+    colorInfo: "#6945da",
     colorSuccess: "#059669",
     colorWarning: "#d97706",
     colorError: "#dc2626",
     colorTextBase: INK,
-    colorBgBase: "#f6f7f9",
+    colorBgBase: "#f6f6fa",
     colorBgContainer: "#ffffff",
     colorBgElevated: "#ffffff",
-    colorBorder: "#e2e6ee",
-    colorBorderSecondary: "#e2e6ee",
-    colorTextSecondary: "#4b5563",
+    colorBorder: "#e4e3ed",
+    colorBorderSecondary: "#e4e3ed",
+    colorTextSecondary: "#504f64",
     colorTextTertiary: "#8b93a1",
     boxShadow: "0 1px 2px rgba(15, 23, 42, 0.04)",
     boxShadowSecondary: "0 6px 20px rgba(15, 23, 42, 0.07), 0 1px 2px rgba(15, 23, 42, 0.04)",
@@ -45,7 +43,7 @@ const lightTheme = {
   components: {
     Button: {
       fontWeight: 500,
-      defaultBorderColor: "#e2e6ee",
+      defaultBorderColor: "#e4e3ed",
       defaultShadow: "none",
       primaryShadow: "none",
       primaryColor: "#ffffff",
@@ -54,13 +52,13 @@ const lightTheme = {
     Segmented: {
       itemSelectedBg: "#ffffff",
       itemSelectedColor: INK,
-      trackBg: "#f0f2f6",
+      trackBg: "#efeff6",
       borderRadius: 8,
     },
     Input: {
-      activeBorderColor: "#2563eb",
-      hoverBorderColor: "#cbd2df",
-      activeShadow: "0 0 0 2px rgba(37, 99, 235, 0.14)",
+      activeBorderColor: "#6945da",
+      hoverBorderColor: "#cecdda",
+      activeShadow: "0 0 0 2px rgba(105, 69, 218, 0.14)",
     },
     Collapse: {
       headerPadding: "8px 0",
@@ -71,9 +69,9 @@ const lightTheme = {
       borderRadius: 8,
     },
     Menu: {
-      horizontalItemSelectedColor: "#2563eb",
+      horizontalItemSelectedColor: "#6945da",
       activeBarHeight: 2,
-      colorPrimary: "#2563eb",
+      colorPrimary: "#6945da",
     },
     Dropdown: {
       borderRadiusLG: 12,
@@ -91,17 +89,17 @@ const darkTheme = {
   algorithm: [theme.darkAlgorithm],
   token: {
     ...sharedToken,
-    colorPrimary: "#60a5fa",
-    colorInfo: "#60a5fa",
+    colorPrimary: "#b39afa",
+    colorInfo: "#b39afa",
     colorSuccess: "#34d399",
     colorWarning: "#fbbf24",
     colorError: "#f87171",
     colorTextBase: PAPER_INK,
-    colorBgBase: "#0d1016",
-    colorBgContainer: "#141821",
-    colorBgElevated: "#1c222e",
-    colorBorder: "#252c3a",
-    colorBorderSecondary: "#252c3a",
+    colorBgBase: "#12121a",
+    colorBgContainer: "#1d1d29",
+    colorBgElevated: "#292938",
+    colorBorder: "#343446",
+    colorBorderSecondary: "#343446",
     colorTextSecondary: "#9aa3b2",
     colorTextTertiary: "#697282",
     boxShadow: "0 1px 2px rgba(0, 0, 0, 0.28)",
@@ -110,35 +108,35 @@ const darkTheme = {
   components: {
     Button: {
       fontWeight: 500,
-      defaultBorderColor: "#252c3a",
+      defaultBorderColor: "#343446",
       defaultShadow: "none",
       primaryShadow: "none",
       primaryColor: "#0b1120",
       contentFontSize: 13,
     },
     Segmented: {
-      itemSelectedBg: "#141821",
+      itemSelectedBg: "#1d1d29",
       itemSelectedColor: PAPER_INK,
-      trackBg: "#1c222e",
+      trackBg: "#292938",
       borderRadius: 8,
     },
     Input: {
-      activeBorderColor: "#60a5fa",
-      hoverBorderColor: "#364054",
-      activeShadow: "0 0 0 2px rgba(96, 165, 250, 0.2)",
+      activeBorderColor: "#b39afa",
+      hoverBorderColor: "#47475b",
+      activeShadow: "0 0 0 2px rgba(179, 154, 250, 0.2)",
     },
     Collapse: {
       headerPadding: "8px 0",
       contentPadding: "8px 0",
     },
     Tooltip: {
-      colorBgSpotlight: "#1c222e",
+      colorBgSpotlight: "#292938",
       borderRadius: 8,
     },
     Menu: {
-      horizontalItemSelectedColor: "#60a5fa",
+      horizontalItemSelectedColor: "#b39afa",
       activeBarHeight: 2,
-      colorPrimary: "#60a5fa",
+      colorPrimary: "#b39afa",
     },
     Dropdown: {
       borderRadiusLG: 12,

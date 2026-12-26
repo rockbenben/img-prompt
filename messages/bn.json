@@ -33,6 +33,7 @@
     "tagView-visual": "ভিজ্যুয়াল",
     "previewImage": "ছবি প্রিভিউ",
     "selectedEmpty": "প্রম্পট তৈরি করতে ট্যাগ বেছে নিন বা উপরে সরাসরি লিখুন",
+    "writePrompt": "প্রম্পট লিখুন",
     "viewPrompt": "প্রম্পট দেখুন"
   },
   "ResultSection": {

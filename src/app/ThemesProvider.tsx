@@ -9,8 +9,8 @@ import { antdThemeFor } from "./antdTheme.mjs";
 type Props = { children: ReactNode; zeroRuntime?: boolean };
 
 // 画布本色，与 globals.css 的 --pp-canvas 一致
-const CANVAS_LIGHT = "#f6f7f9";
-const CANVAS_DARK = "#0d1016";
+const CANVAS_LIGHT = "#f6f6fa";
+const CANVAS_DARK = "#12121a";
 
 export default function ThemesProvider({ children, zeroRuntime = false }: Props) {
   return (

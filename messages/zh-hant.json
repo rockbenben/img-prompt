@@ -32,7 +32,8 @@
     "tagView-compact": "標籤",
     "tagView-visual": "圖卡",
     "previewImage": "檢視大圖",
-    "selectedEmpty": "點選左側標籤組合，或直接在上方輸入",
+    "selectedEmpty": "點選標籤組合，或直接在上方輸入",
+    "writePrompt": "撰寫提示詞",
     "viewPrompt": "檢視提示詞"
   },
   "ResultSection": {

@@ -33,6 +33,7 @@
     "tagView-visual": "Thẻ ảnh",
     "previewImage": "Xem trước ảnh",
     "selectedEmpty": "Chọn thẻ để ghép prompt hoặc nhập trực tiếp ở trên",
+    "writePrompt": "Viết prompt",
     "viewPrompt": "Xem prompt"
   },
   "ResultSection": {

@@ -33,6 +33,7 @@
     "tagView-visual": "การ์ดภาพ",
     "previewImage": "ดูภาพตัวอย่าง",
     "selectedEmpty": "เลือกแท็กเพื่อสร้างพรอมต์ หรือพิมพ์ด้านบนโดยตรง",
+    "writePrompt": "เขียนพรอมต์",
     "viewPrompt": "ดูพรอมต์"
   },
   "ResultSection": {

@@ -58,8 +58,11 @@ const TagVisualCard: FC<TagVisualCardProps> = ({ tag, selected, showPath, previe
             // 5040 条外链缩略图按需懒加载，已配置 unoptimized: true
             // eslint-disable-next-line @next/next/no-img-element
             <img
+              ref={(image) => {
+                if (image?.complete && !image.naturalWidth) setFailedSrc(tag.preview ?? null);
+              }}
               src={tag.preview}
-              alt={gloss || tag.displayName}
+              alt=""
               loading="lazy"
               decoding="async"
               className="pp-vcard-img"
